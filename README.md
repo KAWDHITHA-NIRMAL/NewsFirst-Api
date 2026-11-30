@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-11-28/628862-628862.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/11/New Project (3) (1)-628862_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-11-30/627186-627186.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/11/harini  pm-609621-627186_850x460-628910_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>කොල්ලුපිටියේ පාරේ දමා ගිය මළ සිරුරේ සුලමුල හෙළිවෙයි...</h2>
+<h2>පාසල් කටයුතු සහ වාර විභාග නියමිත පරිදි පැවැත්වෙන බවට අග්‍රාමාත්‍ය හරිනි අමරසූරියගෙන් තහවුරු කිරීමක්...</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-28&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-30&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-11-28/628862-628862.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-11-30/627186-627186.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-11-27/628838-T-56.md"><b>T-56 ගිනිඅවියක් හා පතොරම් කිහිපයක් සමඟ සැකකරුවෙකු අත්අඩංගුවට</b></a> <code>2026-11-27</code></li>
-    <li><a href="News/2026-11-27/628832-628832.md"><b>දික්ඕවිටට ගෙනා යාත්‍රාවේ හෙරොයින් කිලෝ 3ක්</b></a> <code>2026-11-27</code></li>
-    <li><a href="News/2026-11-27/628826-SP-Global-Ratings-CCCC-B-B.md"><b>ශ්‍රී ලංකාවේ මූල්‍ය හා බාහිර තත්ත්වයන් යහපත් ප්‍රවණතාවයක් පෙන්නුම් කිරීම හේතුවෙන් සහ ආදායම් හා විදේශ සංචිත වර්ධනය හේතුවෙන් S&P Global Ratings ආයතනය විසින් ශ්‍රී ලංකාවේ ණය ශ්‍රේණිගත කිරීම් මටටම CCC+/C සිට B-/B දක්වා ඉහළ දමයි.</b></a> <code>2026-11-27</code></li>
-    <li><a href="News/2026-11-27/628820-628820.md"><b>එයාර්බස් ගෝලීය අල්ලස් ජාලය හෙළි කළ විමර්ශන විශේෂඥවරිය නාමල්ගේ නඩුවේ සාක්ෂි දීමට ශ්‍රී ලංකාවට</b></a> <code>2026-11-27</code></li>
-    <li><a href="News/2026-11-28/628856-628856.md"><b>තල්අරඹ වෙරළ තීරයේ මත්ද්‍රව්‍ය වැටලීම</b></a> <code>2026-11-28</code></li>
+    <li><a href="News/2026-11-30/628904-628904.md"><b>රාගමදී පීලි පැන්න ඉන්ධන ප්‍රවාහන දුම්රිය...</b></a> <code>2026-11-30</code></li>
+    <li><a href="News/2026-11-30/628898-A-2026.md"><b>ශ්‍රී ලංකා A කණ්ඩායම 2026 නැගී එන තරු අතර ආසියානු කුසලානය දිනා ගනී...</b></a> <code>2026-11-30</code></li>
+    <li><a href="News/2026-11-29/628892-628892.md"><b>මඩකලපුවේදී අධි බලැති විදුලි රැහැනක ගැටී පුද්ගලයින් 02ක් මරුට.</b></a> <code>2026-11-29</code></li>
+    <li><a href="News/2026-11-29/628886-628886.md"><b>ආදායම් බදු වාර්තා ගොනු කිරීමට දී තිබූ කාලය, දෙසැම්බර් 14 වැනිදා දක්වා දීර්ඝ කෙරේ.</b></a> <code>2026-11-29</code></li>
+    <li><a href="News/2026-11-30/628928-628928.md"><b>අධිවේගී මාර්ග ව්‍යාපෘති 03ක ඉදිකිරීම් ජනපති ප්‍රධානත්වයෙන් හෙට ඇරඹේ</b></a> <code>2026-11-30</code></li>
   </ul>
 </details>
 
