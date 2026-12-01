@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-11-30/627234-627234.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/11/accident-606944-627234_850x460-628916_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-01/628992-628992.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (4)-628992_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ප්‍රදේශ කිහිපයක රිය අනතුරුවලින් පුද්ගලයින් පස් දෙනෙකු මරුට.</h2>
+<h2>නව කැලණි පාලම සහ කොළඹ වරාය යා කෙරෙන වරාය පිවිසුම් ගුවන් අධිවේගී මාර්ගය ජනපති ප්‍රධානත්වයෙන් ජනතා අයිතියට</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-30&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-01&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-11-30/627234-627234.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-01/628992-628992.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-11-30/627186-627186.md"><b>පාසල් කටයුතු සහ වාර විභාග නියමිත පරිදි පැවැත්වෙන බවට අග්‍රාමාත්‍ය හරිනි අමරසූරියගෙන් තහවුරු කිරීමක්...</b></a> <code>2026-11-30</code></li>
-    <li><a href="News/2026-11-30/628904-628904.md"><b>රාගමදී පීලි පැන්න ඉන්ධන ප්‍රවාහන දුම්රිය...</b></a> <code>2026-11-30</code></li>
-    <li><a href="News/2026-11-30/628898-A-2026.md"><b>ශ්‍රී ලංකා A කණ්ඩායම 2026 නැගී එන තරු අතර ආසියානු කුසලානය දිනා ගනී...</b></a> <code>2026-11-30</code></li>
-    <li><a href="News/2026-11-29/628892-628892.md"><b>මඩකලපුවේදී අධි බලැති විදුලි රැහැනක ගැටී පුද්ගලයින් 02ක් මරුට.</b></a> <code>2026-11-29</code></li>
-    <li><a href="News/2026-11-30/628938-101.md"><b>විනිසුරුවරුන් 101 දෙනෙකුට ස්ථාන මාරුවීම්....</b></a> <code>2026-11-30</code></li>
+    <li><a href="News/2026-12-01/628986-628986.md"><b>වැඩ බලන අගවිනිසුරු ලෙස යසන්ත කෝදාගොඩ පත්කරයි</b></a> <code>2026-12-01</code></li>
+    <li><a href="News/2026-12-01/628980-01-12-2026.md"><b>01-12-2026 දිනට අදාළ කැබිනට් තීරණ</b></a> <code>2026-12-01</code></li>
+    <li><a href="News/2026-12-01/628892-628892.md"><b>මහියංගනයේදී පුද්ගලයෙකුට වන අලි ප්‍රහාරයක්.</b></a> <code>2026-12-01</code></li>
+    <li><a href="News/2026-12-01/628968-140.md"><b>සෞඛ්‍ය වෛද්‍ය නිළධාරි කොට්ඨාශ 140 ක මදුරු කීට ගණත්වය ඉහළට.</b></a> <code>2026-12-01</code></li>
+    <li><a href="News/2026-12-01/629010-629010.md"><b>​පුද්ගලයන් ලියාපදිංචි කිරීමේ දෙපාර්තමේන්තුවේ කාර්යාල කිහිපයක් ලබන 05 වන සෙනසුරාදා විවෘතව තැබීමට තීරණය කෙරේ...</b></a> <code>2026-12-01</code></li>
   </ul>
 </details>
 
