@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-01/628992-628992.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (4)-628992_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-02/617367-7-IMF.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/IMF Sri Lanka-782272-617367_850x460-629049_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>නව කැලණි පාලම සහ කොළඹ වරාය යා කෙරෙන වරාය පිවිසුම් ගුවන් අධිවේගී මාර්ගය ජනපති ප්‍රධානත්වයෙන් ජනතා අයිතියට</h2>
+<h2>7 වැනි ණය සමාලෝචනය ගැන IMF විධායක මණ්ඩල ඇගයීම අද...</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-01&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-02&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-01/628992-628992.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-02/617367-7-IMF.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-01/628986-628986.md"><b>වැඩ බලන අගවිනිසුරු ලෙස යසන්ත කෝදාගොඩ පත්කරයි</b></a> <code>2026-12-01</code></li>
-    <li><a href="News/2026-12-01/628980-01-12-2026.md"><b>01-12-2026 දිනට අදාළ කැබිනට් තීරණ</b></a> <code>2026-12-01</code></li>
-    <li><a href="News/2026-12-01/628892-628892.md"><b>මහියංගනයේදී පුද්ගලයෙකුට වන අලි ප්‍රහාරයක්.</b></a> <code>2026-12-01</code></li>
-    <li><a href="News/2026-12-01/628968-140.md"><b>සෞඛ්‍ය වෛද්‍ය නිළධාරි කොට්ඨාශ 140 ක මදුරු කීට ගණත්වය ඉහළට.</b></a> <code>2026-12-01</code></li>
-    <li><a href="News/2026-12-01/629010-629010.md"><b>​පුද්ගලයන් ලියාපදිංචි කිරීමේ දෙපාර්තමේන්තුවේ කාර්යාල කිහිපයක් ලබන 05 වන සෙනසුරාදා විවෘතව තැබීමට තීරණය කෙරේ...</b></a> <code>2026-12-01</code></li>
+    <li><a href="News/2026-12-02/629043-629043.md"><b>ඉතිහාසයේ පළමු වරට නියමිත කාලය තුළදී සුරාබදු දෙපාර්තමේන්තුව සිය ආදායම් ඉලක්ක සපුරයි...</b></a> <code>2026-12-02</code></li>
+    <li><a href="News/2026-12-02/580006-580006.md"><b>සා/පෙළ විභාගයට අදාළ උපකාරක පන්ති හා සම්මන්ත්‍රණ අද මැදියම් රැයේ සිට තහනම්...</b></a> <code>2026-12-02</code></li>
+    <li><a href="News/2026-12-02/629030-629030.md"><b>මෙරට සයිබර් අපරාධ මර්දනයට ඇමරිකාවේ සහය තවදුරටත් !</b></a> <code>2026-12-02</code></li>
+    <li><a href="News/2026-12-02/629024-629024.md"><b>ඔස්කාර් සම්මානලාභී බ්‍රිතාන්‍ය රංගන ශිල්පී ශ්‍රීමත් මයිකල් කේන් (93) අභාවප්‍රාප්ත වෙයි...</b></a> <code>2026-12-02</code></li>
+    <li><a href="News/2026-12-02/629069-629069.md"><b>නාමල් යළි රිමාන්ඩ්</b></a> <code>2026-12-02</code></li>
   </ul>
 </details>
 
