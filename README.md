@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-02/617367-7-IMF.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/IMF Sri Lanka-782272-617367_850x460-629049_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-03/629149-629149.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/ec6e9412-rain-533022-629149_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>7 වැනි ණය සමාලෝචනය ගැන IMF විධායක මණ්ඩල ඇගයීම අද...</h2>
+<h2>ගිනිකොණ දිග මුහුදේ අඩු පීඩන තත්ත්වයක්</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-02&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-03&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-02/617367-7-IMF.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-03/629149-629149.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-02/629043-629043.md"><b>ඉතිහාසයේ පළමු වරට නියමිත කාලය තුළදී සුරාබදු දෙපාර්තමේන්තුව සිය ආදායම් ඉලක්ක සපුරයි...</b></a> <code>2026-12-02</code></li>
-    <li><a href="News/2026-12-02/580006-580006.md"><b>සා/පෙළ විභාගයට අදාළ උපකාරක පන්ති හා සම්මන්ත්‍රණ අද මැදියම් රැයේ සිට තහනම්...</b></a> <code>2026-12-02</code></li>
-    <li><a href="News/2026-12-02/629030-629030.md"><b>මෙරට සයිබර් අපරාධ මර්දනයට ඇමරිකාවේ සහය තවදුරටත් !</b></a> <code>2026-12-02</code></li>
-    <li><a href="News/2026-12-02/629024-629024.md"><b>ඔස්කාර් සම්මානලාභී බ්‍රිතාන්‍ය රංගන ශිල්පී ශ්‍රීමත් මයිකල් කේන් (93) අභාවප්‍රාප්ත වෙයි...</b></a> <code>2026-12-02</code></li>
-    <li><a href="News/2026-12-02/629069-629069.md"><b>නාමල් යළි රිමාන්ඩ්</b></a> <code>2026-12-02</code></li>
+    <li><a href="News/2026-12-03/629143-629143.md"><b>හිටපු පාර්ලිමේන්තු මන්ත්‍රි බුද්ධික පතිරණ අත්අඩංගුවට</b></a> <code>2026-12-03</code></li>
+    <li><a href="News/2026-12-03/629137-Champions-of-the-Earth.md"><b>එක්සත් ජාතීන්ගේ සංවිධානයේ ඉහළතම පාරිසරික ඇගයිම ලෙස සැලකෙන "Champions of the Earth" ගෞරවයට ශ්‍රී ලංකාවේ ආශා ඩි වොස් පාත්‍ර වෙයි...</b></a> <code>2026-12-03</code></li>
+    <li><a href="News/2026-12-03/629130-629130.md"><b>මෙරට මුහුදු සීමාවේ නීති විරෝධීව ධීවර කටයුතුවල නිරතවූ ඉන්දීය ධීවරයින් 17 දෙනෙකු නාවික හමුදා අත්අඩංගුවට...</b></a> <code>2026-12-03</code></li>
+    <li><a href="News/2026-12-03/629118-25-90.md"><b>රුසියානු ප්‍රහාරවලින් දිනක් තුළ යුක්‍රේනයේ පුද්ගලයින් 25 දෙනෙකු මරුට, 90 වැඩි පිරිසකට තුවාල...</b></a> <code>2026-12-03</code></li>
+    <li><a href="News/2026-12-03/629167-2026.md"><b>2026 ජීවිතාරක්ෂක ලෝක ශූරතාවලියේදී ශ්‍රී ලංකාවට රන් පදක්කම් දෙකක්</b></a> <code>2026-12-03</code></li>
   </ul>
 </details>
 
