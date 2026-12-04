@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-04/614655-2026.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/fe8c8b50-school-614655_850x460-621345_850x460-626663_850x460-626743_850x460-629198_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-04/629204-629204.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/76c7177a-6f107527-arrest-handcuffs1_crop-515557-629204_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>2026 තුන්වැනි පාසල් වාරය අදින් අවසන්...</h2>
+<h2>රුපියල් කෝටි 11 මුදල් වංචාවක් සම්බන්ධයෙන් දෙදෙනෙකු අත්අඩංගුවට.</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-04&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-04/614655-2026.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-04/629204-629204.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-04/614655-2026.md"><b>2026 තුන්වැනි පාසල් වාරය අදින් අවසන්...</b></a> <code>2026-12-04</code></li>
+    <li><a href="News/2026-12-04/629192-629192.md"><b>දිවයින ආසන්නයේ අඩු පීඩනයක්: ප්‍රදේශ රැසකට වැසි</b></a> <code>2026-12-04</code></li>
+    <li><a href="News/2026-12-04/629186-629186.md"><b>වෛද්‍යවරු අද(04) පළාත් තුනක වැඩ වර්ජනයක...</b></a> <code>2026-12-04</code></li>
     <li><a href="News/2026-12-04/629180-629180.md"><b>වාර්තා අලුත්වුණු සංචාරක පැමිණීම...</b></a> <code>2026-12-04</code></li>
-    <li><a href="News/2026-12-04/629174-629174.md"><b>පළාත් පාලන ආයතන වෙත යන්ත්‍රෝපකරණ බෙදා දීම අද ජනපති ප්‍රධානත්වයෙන් ගාලුමුවදොර පිටියේදී...</b></a> <code>2026-12-04</code></li>
-    <li><a href="News/2026-12-03/629167-2026.md"><b>2026 ජීවිතාරක්ෂක ලෝක ශූරතාවලියේදී ශ්‍රී ලංකාවට රන් පදක්කම් දෙකක්</b></a> <code>2026-12-03</code></li>
-    <li><a href="News/2026-12-03/629161-629161.md"><b>මුලතිව් දිස්ත්‍රික් ලේකම් ඒ. උමාමහේස්වරන් උතුරු පළාත් ප්‍රධාන ලේකම් ධුරයට</b></a> <code>2026-12-03</code></li>
-    <li><a href="News/2026-12-04/629204-629204.md"><b>රුපියල් කෝටි 11 මුදල් වංචාවක් සම්බන්ධයෙන් දෙදෙනෙකු අත්අඩංගුවට.</b></a> <code>2026-12-04</code></li>
+    <li><a href="News/2026-12-04/629222-629222.md"><b>එක්නැලිගොඩ නඩුවේ තීන්දුව ජනවාරි 08</b></a> <code>2026-12-04</code></li>
   </ul>
 </details>
 
