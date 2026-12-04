@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-03/629149-629149.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/ec6e9412-rain-533022-629149_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-04/614655-2026.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/fe8c8b50-school-614655_850x460-621345_850x460-626663_850x460-626743_850x460-629198_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ගිනිකොණ දිග මුහුදේ අඩු පීඩන තත්ත්වයක්</h2>
+<h2>2026 තුන්වැනි පාසල් වාරය අදින් අවසන්...</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-03&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-04&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-03/629149-629149.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-04/614655-2026.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-03/629143-629143.md"><b>හිටපු පාර්ලිමේන්තු මන්ත්‍රි බුද්ධික පතිරණ අත්අඩංගුවට</b></a> <code>2026-12-03</code></li>
-    <li><a href="News/2026-12-03/629137-Champions-of-the-Earth.md"><b>එක්සත් ජාතීන්ගේ සංවිධානයේ ඉහළතම පාරිසරික ඇගයිම ලෙස සැලකෙන "Champions of the Earth" ගෞරවයට ශ්‍රී ලංකාවේ ආශා ඩි වොස් පාත්‍ර වෙයි...</b></a> <code>2026-12-03</code></li>
-    <li><a href="News/2026-12-03/629130-629130.md"><b>මෙරට මුහුදු සීමාවේ නීති විරෝධීව ධීවර කටයුතුවල නිරතවූ ඉන්දීය ධීවරයින් 17 දෙනෙකු නාවික හමුදා අත්අඩංගුවට...</b></a> <code>2026-12-03</code></li>
-    <li><a href="News/2026-12-03/629118-25-90.md"><b>රුසියානු ප්‍රහාරවලින් දිනක් තුළ යුක්‍රේනයේ පුද්ගලයින් 25 දෙනෙකු මරුට, 90 වැඩි පිරිසකට තුවාල...</b></a> <code>2026-12-03</code></li>
+    <li><a href="News/2026-12-04/629180-629180.md"><b>වාර්තා අලුත්වුණු සංචාරක පැමිණීම...</b></a> <code>2026-12-04</code></li>
+    <li><a href="News/2026-12-04/629174-629174.md"><b>පළාත් පාලන ආයතන වෙත යන්ත්‍රෝපකරණ බෙදා දීම අද ජනපති ප්‍රධානත්වයෙන් ගාලුමුවදොර පිටියේදී...</b></a> <code>2026-12-04</code></li>
     <li><a href="News/2026-12-03/629167-2026.md"><b>2026 ජීවිතාරක්ෂක ලෝක ශූරතාවලියේදී ශ්‍රී ලංකාවට රන් පදක්කම් දෙකක්</b></a> <code>2026-12-03</code></li>
+    <li><a href="News/2026-12-03/629161-629161.md"><b>මුලතිව් දිස්ත්‍රික් ලේකම් ඒ. උමාමහේස්වරන් උතුරු පළාත් ප්‍රධාන ලේකම් ධුරයට</b></a> <code>2026-12-03</code></li>
+    <li><a href="News/2026-12-04/629204-629204.md"><b>රුපියල් කෝටි 11 මුදල් වංචාවක් සම්බන්ධයෙන් දෙදෙනෙකු අත්අඩංගුවට.</b></a> <code>2026-12-04</code></li>
   </ul>
 </details>
 
