@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-05/629272-629272.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (1) (4)-629272_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-05/629278-629278.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (9)-629278_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>15න් පහළ තුන්වන පෙළ පාසල් ක්‍රිකට් ශූරයින් මෙන්න..</h2>
+<h2>මාතර, එළියකන්ද ප්‍රදේශයේ වෙඩි තැබීමකින් ව්‍යාපාරිකයෙක් මරුට</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-05&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-05/629272-629272.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-05/629278-629278.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-05/629272-629272.md"><b>15න් පහළ තුන්වන පෙළ පාසල් ක්‍රිකට් ශූරයින් මෙන්න..</b></a> <code>2026-12-05</code></li>
     <li><a href="News/2026-12-05/629266-629266.md"><b>කළුතර සංගීත සංදර්ශනයක ගැටුමක්: පුද්ගලයෙකු මරුට.</b></a> <code>2026-12-05</code></li>
     <li><a href="News/2026-12-05/629260-629260.md"><b>මහවදී තියුණු ආයුධයකින් පහරදී පුද්ගලයෙකු ඝාතනය කෙරේ....</b></a> <code>2026-12-05</code></li>
-    <li><a href="News/2026-12-05/629248-629248.md"><b>ප්‍රදේශ රැසකට අදත්(05) තද වැසි...</b></a> <code>2026-12-05</code></li>
-    <li><a href="News/2026-12-05/629242-1218.md"><b>දින තුනක් ඇතුළත මෙරටින් ඩෙංගු රෝගීන් 1218ක්</b></a> <code>2026-12-05</code></li>
     <li><a href="News/2026-12-05/629254-629254.md"><b>හර්ෂිතා සමරවික්‍රම ශ්‍රී ලංකා කාන්තා ක්‍රිකට් කණ්ඩායමේ නව නායිකාව ලෙස පත් කෙරේ!</b></a> <code>2026-12-05</code></li>
+    <li><a href="News/2026-12-05/629297-629297.md"><b>ශ්‍රී ලංකා ක්‍රිකට් නව පනත් කෙටුම්පත සම්මත වෙයි.</b></a> <code>2026-12-05</code></li>
   </ul>
 </details>
 
