@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-04/629204-629204.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/76c7177a-6f107527-arrest-handcuffs1_crop-515557-629204_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-05/629272-629272.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (1) (4)-629272_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>රුපියල් කෝටි 11 මුදල් වංචාවක් සම්බන්ධයෙන් දෙදෙනෙකු අත්අඩංගුවට.</h2>
+<h2>15න් පහළ තුන්වන පෙළ පාසල් ක්‍රිකට් ශූරයින් මෙන්න..</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-04&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-05&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-04/629204-629204.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-05/629272-629272.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-04/614655-2026.md"><b>2026 තුන්වැනි පාසල් වාරය අදින් අවසන්...</b></a> <code>2026-12-04</code></li>
-    <li><a href="News/2026-12-04/629192-629192.md"><b>දිවයින ආසන්නයේ අඩු පීඩනයක්: ප්‍රදේශ රැසකට වැසි</b></a> <code>2026-12-04</code></li>
-    <li><a href="News/2026-12-04/629186-629186.md"><b>වෛද්‍යවරු අද(04) පළාත් තුනක වැඩ වර්ජනයක...</b></a> <code>2026-12-04</code></li>
-    <li><a href="News/2026-12-04/629180-629180.md"><b>වාර්තා අලුත්වුණු සංචාරක පැමිණීම...</b></a> <code>2026-12-04</code></li>
-    <li><a href="News/2026-12-04/629222-629222.md"><b>එක්නැලිගොඩ නඩුවේ තීන්දුව ජනවාරි 08</b></a> <code>2026-12-04</code></li>
+    <li><a href="News/2026-12-05/629266-629266.md"><b>කළුතර සංගීත සංදර්ශනයක ගැටුමක්: පුද්ගලයෙකු මරුට.</b></a> <code>2026-12-05</code></li>
+    <li><a href="News/2026-12-05/629260-629260.md"><b>මහවදී තියුණු ආයුධයකින් පහරදී පුද්ගලයෙකු ඝාතනය කෙරේ....</b></a> <code>2026-12-05</code></li>
+    <li><a href="News/2026-12-05/629248-629248.md"><b>ප්‍රදේශ රැසකට අදත්(05) තද වැසි...</b></a> <code>2026-12-05</code></li>
+    <li><a href="News/2026-12-05/629242-1218.md"><b>දින තුනක් ඇතුළත මෙරටින් ඩෙංගු රෝගීන් 1218ක්</b></a> <code>2026-12-05</code></li>
+    <li><a href="News/2026-12-05/629254-629254.md"><b>හර්ෂිතා සමරවික්‍රම ශ්‍රී ලංකා කාන්තා ක්‍රිකට් කණ්ඩායමේ නව නායිකාව ලෙස පත් කෙරේ!</b></a> <code>2026-12-05</code></li>
   </ul>
 </details>
 
