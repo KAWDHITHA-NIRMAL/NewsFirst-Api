@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-06/629348-629348.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (1)-629348_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-07/629373-629373.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/c7411b8c-examination-department-498994-499072-629373_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ශ්‍රී ලංකා ක්‍රිකට් නව පනත් කෙටුම්පත කතානායකවරයා අත්සන් කිරීමට නියමිතයි.. - කතානායක කාර්යාලය</h2>
+<h2>හැඳුනුම්පත් ලබා ගැනීමට පැමිණෙන සා.පෙළ සිසුන් වෙනුවෙන් අදත් විශේෂ පහසුකම් -පුද්ගලයන් ලියාපදිංචි කිරීමේ දෙපාර්තමේන්තුව -</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-06&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-07&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-06/629348-629348.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-07/629373-629373.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-07/629360-629360.md"><b>අද කාලගුණ තත්ත්වය</b></a> <code>2026-12-07</code></li>
+    <li><a href="News/2026-12-07/629354-629354.md"><b>ගල් පෙරළීමෙන්, අවහිර වුණු හුන්නස්ගිරිය, ගලේකැලේ</b></a> <code>2026-12-07</code></li>
+    <li><a href="News/2026-12-06/629348-629348.md"><b>ශ්‍රී ලංකා ක්‍රිකට් නව පනත් කෙටුම්පත කතානායකවරයා අත්සන් කිරීමට නියමිතයි.. - කතානායක කාර්යාලය</b></a> <code>2026-12-06</code></li>
     <li><a href="News/2026-12-06/627077-627077.md"><b>උත්සව සමයේ ගමන් බිමන් ගැන විමසිල්ලෙන් පොලිසියෙන් ජනතාවට උපදෙස්.</b></a> <code>2026-12-06</code></li>
-    <li><a href="News/2026-12-06/629334-100.md"><b>අඩුපීඩන කලාපය හෙට පීඩන අවපාතයක් වන ලකුණු, ප්‍රදේශ රැසකට මිලිමීටර් 100ට වැඩි තද වැසි..</b></a> <code>2026-12-06</code></li>
-    <li><a href="News/2026-12-06/629328-629328.md"><b>රුමේෂ් තරංග‌ගෙන් 50වැනි ජාතික මහා ක්‍රීඩා උළෙලේදී නව තරගාවලි වාර්තාවක්...</b></a> <code>2026-12-06</code></li>
-    <li><a href="News/2026-12-06/629321-629321.md"><b>සෞදි අරාබියේ මරණ දඬුවම නියමව සිට ඉන් නිදහස හිමිවූ අනෝජන් සිවරාසා යළි දිවයිනට පැමිණෙයි</b></a> <code>2026-12-06</code></li>
-    <li><a href="News/2026-12-07/629366-629366.md"><b>ඉහළ යන ඩෙංගු අවදානම පාලනයට අද සිට විශේෂ වැඩසටහනක්.</b></a> <code>2026-12-07</code></li>
+    <li><a href="News/2026-12-07/629309-629309.md"><b>දිස්ත්‍රික්ක 16 ක් සඳහා තද වැසි පිළිබඳ අනතුරු ඇඟවීමේ නිවේදනයක්.</b></a> <code>2026-12-07</code></li>
   </ul>
 </details>
 
