@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-08/629204-629204.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/76c7177a-6f107527-arrest-handcuffs1_crop-515557-629204_850x460-629448_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-08/629455-08-12-2026.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/e846d8c0-cabinet-4[1]-495453-624783-629455_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>නීතිවිරෝධීව ධීවර කටයුතුවල නිරතවූ ඉන්දීය ධීවරයින් 15 ක් අත් අඩංගුවට.</h2>
+<h2>08-12-2026 දිනට අදාළ කැබිනට් තීරණ</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-08&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-08/629204-629204.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-08/629455-08-12-2026.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-08/629204-629204.md"><b>නීතිවිරෝධීව ධීවර කටයුතුවල නිරතවූ ඉන්දීය ධීවරයින් 15 ක් අත් අඩංගුවට.</b></a> <code>2026-12-08</code></li>
     <li><a href="News/2026-12-08/628892-628892.md"><b>අම්බලන්ගොඩ ප්‍රදේශයේදී පුද්ගල මල සිරුරු දෙකක් සොයා ගෙන තිබේ.</b></a> <code>2026-12-08</code></li>
-    <li><a href="News/2026-12-08/629424-629424.md"><b>යාල්දේවි දුම්රිය අද සිට දිනපතා ධාවනයට...</b></a> <code>2026-12-08</code></li>
-    <li><a href="News/2026-12-08/629418-629418.md"><b>පුරා විද්‍යා බලධාරින් අද දීඝවාපි ස්ථූපය නිරික්ෂණයට...</b></a> <code>2026-12-08</code></li>
-    <li><a href="News/2026-12-08/629412-2026.md"><b>2026 ස/පෙළ විභාගය අදින් ඇරඹෙයි...</b></a> <code>2026-12-08</code></li>
-    <li><a href="News/2026-12-08/629455-08-12-2026.md"><b>08-12-2026 දිනට අදාළ කැබිනට් තීරණ</b></a> <code>2026-12-08</code></li>
+    <li><a href="News/2026-12-08/629436-629436.md"><b>කලා ඔයේ ජල මට්ටම ගංවතුර තත්ත්වයට ආසන්න වෙයි.</b></a> <code>2026-12-08</code></li>
+    <li><a href="News/2026-12-08/629430-629430.md"><b>හදිසි ආපදා තත්ත්වයන්ට මුහුණ දීමට පොලිස් මූලස්ථානයේ විශේෂ මෙහෙයුම් මැදිරියක්.</b></a> <code>2026-12-08</code></li>
+    <li><a href="News/2026-12-08/629473-629473.md"><b>රඛිත, චරිත්, වරුෂ එරෙහි නඩුව මාර්තු 9</b></a> <code>2026-12-08</code></li>
   </ul>
 </details>
 
