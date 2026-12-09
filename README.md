@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-08/629455-08-12-2026.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/e846d8c0-cabinet-4[1]-495453-624783-629455_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-09/629497-629497.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project-629497_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>08-12-2026 දිනට අදාළ කැබිනට් තීරණ</h2>
+<h2>ජාත්‍යන්තර දූෂණ විරෝධී දිනය අදයි..</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-08&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-09&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-08/629455-08-12-2026.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-09/629497-629497.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-08/629204-629204.md"><b>නීතිවිරෝධීව ධීවර කටයුතුවල නිරතවූ ඉන්දීය ධීවරයින් 15 ක් අත් අඩංගුවට.</b></a> <code>2026-12-08</code></li>
-    <li><a href="News/2026-12-08/628892-628892.md"><b>අම්බලන්ගොඩ ප්‍රදේශයේදී පුද්ගල මල සිරුරු දෙකක් සොයා ගෙන තිබේ.</b></a> <code>2026-12-08</code></li>
-    <li><a href="News/2026-12-08/629436-629436.md"><b>කලා ඔයේ ජල මට්ටම ගංවතුර තත්ත්වයට ආසන්න වෙයි.</b></a> <code>2026-12-08</code></li>
-    <li><a href="News/2026-12-08/629430-629430.md"><b>හදිසි ආපදා තත්ත්වයන්ට මුහුණ දීමට පොලිස් මූලස්ථානයේ විශේෂ මෙහෙයුම් මැදිරියක්.</b></a> <code>2026-12-08</code></li>
+    <li><a href="News/2026-12-09/629461-629461.md"><b>ප්‍රශ්න පත්‍ර විශේෂ ආරක්ෂාවක් යටතේ සම්බන්ධීකරණ මධ්‍යස්ථානවල - විභාග දෙපාර්තමේන්තුව</b></a> <code>2026-12-09</code></li>
     <li><a href="News/2026-12-08/629473-629473.md"><b>රඛිත, චරිත්, වරුෂ එරෙහි නඩුව මාර්තු 9</b></a> <code>2026-12-08</code></li>
+    <li><a href="News/2026-12-08/629467-629467.md"><b>අර්චුනාගේ පුරප්පාඩුවට කෞෂල්‍යා නරේන්ද්‍රන්ගේ නම ගැසට් කෙරේ</b></a> <code>2026-12-08</code></li>
+    <li><a href="News/2026-12-08/629461-629461.md"><b>අ.පො.ස සා/පෙළ විභාගය දින දෙකකින් කල් දැමේ..</b></a> <code>2026-12-08</code></li>
+    <li><a href="News/2026-12-09/629503-629503.md"><b>ශ්‍රී ලංකාවේ ඩිජිටල් පරිවර්තනය ශක්තිමත් කිරීමට ඇමරිකාවෙන් ඩොලර් මිලියන 15ක ප්‍රදානයක්</b></a> <code>2026-12-09</code></li>
   </ul>
 </details>
 
