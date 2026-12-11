@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-10/629576-629576.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (1) (6)-629576_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-11/629639-629639.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (1) (9)-629639_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ඩයන් ගෝමස් නැවතත් ලෝක බොක්සිං සංගමයේ විධායක කමිටුවට...</h2>
+<h2>ගාදි අයිසන්කොත් ඊශ්‍රායලයේ අගමැති ධුරයේ දිවුරුම් දෙයි...</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-10&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-11&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-10/629576-629576.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-11/629639-629639.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-10/629570-629570.md"><b>ජල ගැලීම් හේතුවෙන් මාර්ග දෙකක දුම්රිය ධාවනය සීමා වෙයි...</b></a> <code>2026-12-10</code></li>
-    <li><a href="News/2026-12-10/629563-629563.md"><b>දීඝවාපී ස්ථූපයේ කොටසක් කඩා වැටීමට හේතුව, ගර්භයට සිදුවූ ජල කාන්දුවක් - වැඩබලන පුරාවිද්‍යා අධ්‍යක්ෂ ජනරාල්</b></a> <code>2026-12-10</code></li>
-    <li><a href="News/2026-12-10/629557-629557.md"><b>ඔස්ට්‍රේලියා දෘශ්‍යාබාධිත ක්‍රිකට් කණ්ඩායම දිවයිනට...</b></a> <code>2026-12-10</code></li>
-    <li><a href="News/2026-12-10/629551-629551.md"><b>ජාත්‍යන්තර මානව හිමිකම් දිනය අදයි...</b></a> <code>2026-12-10</code></li>
-    <li><a href="News/2026-12-10/629539-Revenge-Dress-58.md"><b>ඩයනා කුමරියගේ සුප්‍රකට ‘Revenge Dress’ එක ඩොලර් මිලියන 5.8කට වෙන්දේසි වෙයි!</b></a> <code>2026-12-10</code></li>
+    <li><a href="News/2026-12-11/629633-629633.md"><b>ගල්මුරුව කනිෂ්ඨ විද්‍යාලයට ගම්මැද්දෙන් නව පුස්තකාල ගොඩනැගිල්ලක්...</b></a> <code>2026-12-11</code></li>
+    <li><a href="News/2026-12-11/629627-629627.md"><b>දින දෙකක් කල්දැමූ සාමාන්‍ය පෙළ විභාගය අද (11) සිට යළි ඇරඹේ...</b></a> <code>2026-12-11</code></li>
+    <li><a href="News/2026-12-11/629621-100.md"><b>පැයට කිලෝමීටර 100ය ඉක්මවූ වේගයකින් කානි සුළි කුණාටුව මාලදිවයිනට ඇතුළු වෙයි....</b></a> <code>2026-12-11</code></li>
+    <li><a href="News/2026-12-10/629615-629615.md"><b>ඉහළ යන උද්ධමනය පාලනයට ඇමරිකාවේ පොලී අනුපාත ඉහළට</b></a> <code>2026-12-10</code></li>
+    <li><a href="News/2026-12-10/629607-629607.md"><b>සමාන්‍ය පෙළ විභාගය හෙට සිට යළිත්...</b></a> <code>2026-12-10</code></li>
   </ul>
 </details>
 
