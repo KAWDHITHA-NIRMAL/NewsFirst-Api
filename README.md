@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-11/629675-629675.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (7)-629675_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-12/629708-629708.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (3)-629708_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>චාමර සම්පත් සහ ඔහුගේ හිටපු පෞද්ගලික ලේකම්ට ඇප</h2>
+<h2>උත්සව සමය වෙනුවෙන් තාවකාලික සටන් විරාම 2කට යුක්‍රේන - රුසියා නායකයින් එකඟ වූ බව ඩොනල්ඩ් ට්‍රම්ප් කියයි.</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-11&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-12&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-11/629675-629675.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-12/629708-629708.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-11/629657-629657.md"><b>ආනන්ද පාලිතට ඇප...</b></a> <code>2026-12-11</code></li>
-    <li><a href="News/2026-12-11/629651-629651.md"><b>අදත් ප්‍රදේශ කිහිපයකට වැසි...</b></a> <code>2026-12-11</code></li>
-    <li><a href="News/2026-12-11/629645-629645.md"><b>ඩුබායිහිදී පිටුවහල් කළ මත්ද්‍රව්‍ය ජාවාරම්කාර අබ්දුල් රහීම් මකීම් කටුනායකදී අත්අඩංගුවට...</b></a> <code>2026-12-11</code></li>
+    <li><a href="News/2026-12-12/629702-23-86-000.md"><b>වැස්සෙන් දිස්ත්‍රික්ක 23ක, පුද්ගලයින් 86 000කට පීඩා</b></a> <code>2026-12-12</code></li>
+    <li><a href="News/2026-12-12/629695-629695.md"><b>මහවැලි ගඟ පිටාර ගලයි....</b></a> <code>2026-12-12</code></li>
+    <li><a href="News/2026-12-12/629689-18-TIN.md"><b>අවු:18 ට වැඩි පුද්ගලයන්ට TIN අංකය අනිවාර්ය කර නිකුත් කළ ගැසට් නිවේදනය අවලංගු කර, ණය කාඩ්පත් හිමියන් ඇතුළු කාණ්ඩ කිහිපයක් ඇතුළත් කරමින්, නව ගැසට් නිවේදනයක්.</b></a> <code>2026-12-12</code></li>
     <li><a href="News/2026-12-11/629681-629681.md"><b>සිරිලිය සවිය භාණ්ඩාගාරිකගෙනුත් ප්‍රශ්න කිරීමට සූදානම්...</b></a> <code>2026-12-11</code></li>
-    <li><a href="News/2026-12-11/629663-629663.md"><b>අයහපත් කාලගුණික තත්ත්වයට මුහුණදීම සඳහා ආයතන මට්ටමින් ක්‍රියාත්මක වැඩපිළිවෙළ ජනපතිගේ විමසුමට..</b></a> <code>2026-12-11</code></li>
+    <li><a href="News/2026-12-12/629726-629726.md"><b>දිස්ත්‍රික්ක හයකට ප්‍රබල අකුණු පිළිබඳ අනතුරු ඇඟවීම්!</b></a> <code>2026-12-12</code></li>
   </ul>
 </details>
 
