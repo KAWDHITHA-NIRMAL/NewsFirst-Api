@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-12/629738-2026-215.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/d64b61df-tourists-497387-629738_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-13/629819-629819.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (3)-629819_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>2026 වර්ෂයේ මේ දක්වා කාලය තුළ සංචාරකයින් මිලියන 2.15කට අධික සංඛ්‍යාවක් මෙරටට...</h2>
+<h2>70 හැවිරිදි කාන්තාවකට විදුලි සැර වැද්දවීමේ සිද්ධියක් මුල් කරගනිමින් ඇමරිකාවේ පොලිස් දෙපාර්තමේන්තුවක්ම ඉල්ලා අස්වෙයි.</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-12&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-13&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-12/629738-2026-215.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-13/629819-629819.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-12/629732-11-Black-Hawk.md"><b>වසර 11කට පසු කැනඩාවට ගිය මෝදිට දැඩි ආරක්ෂාවක් – Black Hawk හෙලිකොප්ටර්වලින් ගුවන් ආරක්ෂාව!</b></a> <code>2026-12-12</code></li>
-    <li><a href="News/2026-12-12/629726-629726.md"><b>දිස්ත්‍රික්ක හයකට ප්‍රබල අකුණු පිළිබඳ අනතුරු ඇඟවීම්!</b></a> <code>2026-12-12</code></li>
-    <li><a href="News/2026-12-12/629720-828.md"><b>ශ්‍රී ලාංකික විදෙස්ගත ශ්‍රමිකයින්ගෙන් ඩොලර් බිලියන 8.28ක වාර්තාගත ප්‍රේෂණයක්!</b></a> <code>2026-12-12</code></li>
-    <li><a href="News/2026-12-12/629714-629714.md"><b>ලෝකයේ රටවල් 06ක ආගමන පද්ධතිවල ආරක්ෂක දුර්වලතා හෙළි කළ ජාත්‍යන්තර විමර්ශනයට ශ්‍රී ලංකාවත්!</b></a> <code>2026-12-12</code></li>
-    <li><a href="News/2026-12-13/629760-629760.md"><b>සේරුනුවර, කාංගුවේලි කෝවිල අසලින් මහවැලි ගඟේ ආරක්ෂිත බැම්ම කඩාගෙන යයි</b></a> <code>2026-12-13</code></li>
+    <li><a href="News/2026-12-13/629803-629803.md"><b>මහව ප්‍රදේශයේදී අනවසර විදුලි රැහැනක ගැටීමෙන් පුද්ගලයින් දෙදෙනෙකු මරුට</b></a> <code>2026-12-13</code></li>
+    <li><a href="News/2026-12-13/629778-629778.md"><b>ලබන වසරේ, ඉන්දීය ජනරජ දින උළෙලේ ප්‍රධාන ආරාධිතයා ජනපති අනුර කුමාර දිසානායක බව, විදෙස් මාධ්‍ය වාර්තා කරයි</b></a> <code>2026-12-13</code></li>
+    <li><a href="News/2026-12-13/629772-629772.md"><b>බියගම සිට රත්මලාන දුම්රිය ස්ථානයටත් මෙට්‍රෝ බස්</b></a> <code>2026-12-13</code></li>
+    <li><a href="News/2026-12-13/629766-629766.md"><b>ප්‍රදේශ කිහිපයකට අදත් වැසි</b></a> <code>2026-12-13</code></li>
+    <li><a href="News/2026-12-13/629809-629809.md"><b>දිස්ත්‍රික්ක 15කට ප්‍රබල අකුණු පිළිබඳ අනතුරු ඇඟවීම්!</b></a> <code>2026-12-13</code></li>
   </ul>
 </details>
 
