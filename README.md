@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-13/629819-629819.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (3)-629819_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-14/629855-Facebook-Instagram-WhatsApp.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (3) (3)-629855_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>70 හැවිරිදි කාන්තාවකට විදුලි සැර වැද්දවීමේ සිද්ධියක් මුල් කරගනිමින් ඇමරිකාවේ පොලිස් දෙපාර්තමේන්තුවක්ම ඉල්ලා අස්වෙයි.</h2>
+<h2>Facebook, Instagram සහ WhatsApp සමාජ මාධ්‍ය ජාලාවල බිඳවැටීමක්...</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-13&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-14&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-13/629819-629819.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-14/629855-Facebook-Instagram-WhatsApp.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-13/629803-629803.md"><b>මහව ප්‍රදේශයේදී අනවසර විදුලි රැහැනක ගැටීමෙන් පුද්ගලයින් දෙදෙනෙකු මරුට</b></a> <code>2026-12-13</code></li>
-    <li><a href="News/2026-12-13/629778-629778.md"><b>ලබන වසරේ, ඉන්දීය ජනරජ දින උළෙලේ ප්‍රධාන ආරාධිතයා ජනපති අනුර කුමාර දිසානායක බව, විදෙස් මාධ්‍ය වාර්තා කරයි</b></a> <code>2026-12-13</code></li>
-    <li><a href="News/2026-12-13/629772-629772.md"><b>බියගම සිට රත්මලාන දුම්රිය ස්ථානයටත් මෙට්‍රෝ බස්</b></a> <code>2026-12-13</code></li>
-    <li><a href="News/2026-12-13/629766-629766.md"><b>ප්‍රදේශ කිහිපයකට අදත් වැසි</b></a> <code>2026-12-13</code></li>
-    <li><a href="News/2026-12-13/629809-629809.md"><b>දිස්ත්‍රික්ක 15කට ප්‍රබල අකුණු පිළිබඳ අනතුරු ඇඟවීම්!</b></a> <code>2026-12-13</code></li>
+    <li><a href="News/2026-12-14/629849-629849.md"><b>සර්බියාවේ පිපිරීමෙන් මිය ගිය ගණන 14ක් දක්වා ඉහළට...</b></a> <code>2026-12-14</code></li>
+    <li><a href="News/2026-12-14/629843-23-90355.md"><b>අධික වැස්සෙන් දිස්ත්‍රික්ක 23ක පුද්ගලයින් 90,355 දෙනෙකුට පීඩා...</b></a> <code>2026-12-14</code></li>
+    <li><a href="News/2026-12-14/624827-624827.md"><b>ආදායම් බදු වාර්තා ගොනුකිරීමට ලබාදී තිබූ කාලය අදින් අවසන්...</b></a> <code>2026-12-14</code></li>
+    <li><a href="News/2026-12-14/629297-2027.md"><b>2027 අයවැය තෙවැනිවර කියවීමේ ඡන්ද විමසීම අද...</b></a> <code>2026-12-14</code></li>
+    <li><a href="News/2026-12-13/629825-629825.md"><b>ඉන්දියාවට එරෙහිව ශ්‍රී ලංකාවට කඩුලු 6ක අතිවිශිෂ්ට ජයක් ලබයි.</b></a> <code>2026-12-13</code></li>
   </ul>
 </details>
 
