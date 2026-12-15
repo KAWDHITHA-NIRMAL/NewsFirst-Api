@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-14/629855-Facebook-Instagram-WhatsApp.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (3) (3)-629855_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-15/629455-2026-12-15.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/e846d8c0-cabinet-4[1]-495453-624783-629455_850x460-629927_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>Facebook, Instagram සහ WhatsApp සමාජ මාධ්‍ය ජාලාවල බිඳවැටීමක්...</h2>
+<h2>2026-12-15 දිනට අදාළ කැබිනට් තීරණ...</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-14&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-15&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-14/629855-Facebook-Instagram-WhatsApp.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-15/629455-2026-12-15.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-14/629849-629849.md"><b>සර්බියාවේ පිපිරීමෙන් මිය ගිය ගණන 14ක් දක්වා ඉහළට...</b></a> <code>2026-12-14</code></li>
-    <li><a href="News/2026-12-14/629843-23-90355.md"><b>අධික වැස්සෙන් දිස්ත්‍රික්ක 23ක පුද්ගලයින් 90,355 දෙනෙකුට පීඩා...</b></a> <code>2026-12-14</code></li>
-    <li><a href="News/2026-12-14/624827-624827.md"><b>ආදායම් බදු වාර්තා ගොනුකිරීමට ලබාදී තිබූ කාලය අදින් අවසන්...</b></a> <code>2026-12-14</code></li>
-    <li><a href="News/2026-12-14/629297-2027.md"><b>2027 අයවැය තෙවැනිවර කියවීමේ ඡන්ද විමසීම අද...</b></a> <code>2026-12-14</code></li>
-    <li><a href="News/2026-12-14/629861-629861.md"><b>අර්ජුන් ඇලෝෂියස් අල්ලස් කොමිසමේ අත්අඩංගුවට</b></a> <code>2026-12-14</code></li>
+    <li><a href="News/2026-12-15/629260-629260.md"><b>මාතර, කොටුවේගොඩදී පුද්ගලයෙකු ඝාතනය කෙරේ.</b></a> <code>2026-12-15</code></li>
+    <li><a href="News/2026-12-15/629903-400-CID.md"><b>හුංගම ගබඩාවකින් පුපුරන ද්‍රව්‍ය කිලෝග්‍රෑම් 400 ක් අස්ථාන ගත වීම ගැන CID විමර්ශන</b></a> <code>2026-12-15</code></li>
+    <li><a href="News/2026-12-15/629891-AI-Anthropic.md"><b>AI ආකෘති ඇතුළත සිදුවන්නේ කුමක්දැයි කිසිවෙකු දන්නේ නැහැ - Anthropic ප්‍රධානී කියයි</b></a> <code>2026-12-15</code></li>
+    <li><a href="News/2026-12-15/629885-6-AI.md"><b>ඉදිරි මාස 6 තුළ AI ව්‍යසනයක් ඇතිවිය හැකියි, ෆින්ලන්ත ජනපතිගෙන් අනතුරු ඇඟවීමක්</b></a> <code>2026-12-15</code></li>
+    <li><a href="News/2026-12-15/629921-629921.md"><b>නාලක ගොඩහේවා අල්ලස් කොමිසමේ අත්අඩංගුවට</b></a> <code>2026-12-15</code></li>
   </ul>
 </details>
 
