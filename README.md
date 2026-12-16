@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-16/629957-629957.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (1) (4)-629957_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-16/629963-2022-370.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (1) (6)-629963_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ශ්‍රී ලංකා - ඉන්දියා දෙවැනි එක් දින ක්‍රිකට් තරගය අද...</h2>
+<h2>2022 වසරේ ස්වෛරී බැඳුම්කර ණය පැහැරහැරීම: ශ්‍රී ලංකාවට එරෙහිව ඇමරිකානු අධිකරණයෙන් ඩොලර් මිලියන 370ක තීන්දුවක්!</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-16&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-16/629957-629957.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-16/629963-2022-370.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-16/629957-629957.md"><b>ශ්‍රී ලංකා - ඉන්දියා දෙවැනි එක් දින ක්‍රිකට් තරගය අද...</b></a> <code>2026-12-16</code></li>
     <li><a href="News/2026-12-16/609755-609755.md"><b>උත්සව සමය වෙනුවෙන් විශේෂ රථවාහන වැටලීම්... - පොලීසිය</b></a> <code>2026-12-16</code></li>
     <li><a href="News/2026-12-16/629945-AI-Anthropic.md"><b>මිනිසාට AI සමඟ වේගයෙන් ඉදිරියට යා නොහැකි යුගය ආරම්භ වී තිබෙනවා – Anthropic සම-නිර්මාතෘගෙන් අනතුරු ඇඟවීමක්!</b></a> <code>2026-12-16</code></li>
     <li><a href="News/2026-12-16/629939-629939.md"><b>ගල් අඟුරු ප්‍රසම්පාදනයේ නව ප්‍රතිපත්තිමය වෙනස්කම් නිර්දේශයට නව කමිටුවක්....</b></a> <code>2026-12-16</code></li>
-    <li><a href="News/2026-12-15/629455-2026-12-15.md"><b>2026-12-15 දිනට අදාළ කැබිනට් තීරණ...</b></a> <code>2026-12-15</code></li>
-    <li><a href="News/2026-12-16/629969-IPL.md"><b>IPL වාර්තා අලුත් කරමින් වෙන්දේසි ඉතිහාසයේ මෙතෙක් වැඩිම මිල මතීෂ පතිරණට!</b></a> <code>2026-12-16</code></li>
+    <li><a href="News/2026-12-16/629981-629981.md"><b>බදුල්ල හාලි ඇල භූ චලන 2ක්..</b></a> <code>2026-12-16</code></li>
   </ul>
 </details>
 
