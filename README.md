@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-15/629455-2026-12-15.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/e846d8c0-cabinet-4[1]-495453-624783-629455_850x460-629927_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-16/629957-629957.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (1) (4)-629957_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>2026-12-15 දිනට අදාළ කැබිනට් තීරණ...</h2>
+<h2>ශ්‍රී ලංකා - ඉන්දියා දෙවැනි එක් දින ක්‍රිකට් තරගය අද...</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-15&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-16&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-15/629455-2026-12-15.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-16/629957-629957.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-15/629260-629260.md"><b>මාතර, කොටුවේගොඩදී පුද්ගලයෙකු ඝාතනය කෙරේ.</b></a> <code>2026-12-15</code></li>
-    <li><a href="News/2026-12-15/629903-400-CID.md"><b>හුංගම ගබඩාවකින් පුපුරන ද්‍රව්‍ය කිලෝග්‍රෑම් 400 ක් අස්ථාන ගත වීම ගැන CID විමර්ශන</b></a> <code>2026-12-15</code></li>
-    <li><a href="News/2026-12-15/629891-AI-Anthropic.md"><b>AI ආකෘති ඇතුළත සිදුවන්නේ කුමක්දැයි කිසිවෙකු දන්නේ නැහැ - Anthropic ප්‍රධානී කියයි</b></a> <code>2026-12-15</code></li>
-    <li><a href="News/2026-12-15/629885-6-AI.md"><b>ඉදිරි මාස 6 තුළ AI ව්‍යසනයක් ඇතිවිය හැකියි, ෆින්ලන්ත ජනපතිගෙන් අනතුරු ඇඟවීමක්</b></a> <code>2026-12-15</code></li>
-    <li><a href="News/2026-12-15/629921-629921.md"><b>නාලක ගොඩහේවා අල්ලස් කොමිසමේ අත්අඩංගුවට</b></a> <code>2026-12-15</code></li>
+    <li><a href="News/2026-12-16/609755-609755.md"><b>උත්සව සමය වෙනුවෙන් විශේෂ රථවාහන වැටලීම්... - පොලීසිය</b></a> <code>2026-12-16</code></li>
+    <li><a href="News/2026-12-16/629945-AI-Anthropic.md"><b>මිනිසාට AI සමඟ වේගයෙන් ඉදිරියට යා නොහැකි යුගය ආරම්භ වී තිබෙනවා – Anthropic සම-නිර්මාතෘගෙන් අනතුරු ඇඟවීමක්!</b></a> <code>2026-12-16</code></li>
+    <li><a href="News/2026-12-16/629939-629939.md"><b>ගල් අඟුරු ප්‍රසම්පාදනයේ නව ප්‍රතිපත්තිමය වෙනස්කම් නිර්දේශයට නව කමිටුවක්....</b></a> <code>2026-12-16</code></li>
+    <li><a href="News/2026-12-15/629455-2026-12-15.md"><b>2026-12-15 දිනට අදාළ කැබිනට් තීරණ...</b></a> <code>2026-12-15</code></li>
+    <li><a href="News/2026-12-16/629969-IPL.md"><b>IPL වාර්තා අලුත් කරමින් වෙන්දේසි ඉතිහාසයේ මෙතෙක් වැඩිම මිල මතීෂ පතිරණට!</b></a> <code>2026-12-16</code></li>
   </ul>
 </details>
 
