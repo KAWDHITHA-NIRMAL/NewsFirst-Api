@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-17/630011-630011.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/6cd693a6-rain--499296-630011_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-18/630108-630108.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (7)-630108_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>හෙට(18) සිට වැස්ස වැඩිවන බවට අනාවැකි.</h2>
+<h2>ලොව දක්ෂිණ‍ ධ්‍රැවයට ළඟා වූ පළමු ශ්‍රී ලාංකිකයා ලෙස ජොහාන් පීරිස් ඉතිහාසයට එක්වෙයි!</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-17&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-18&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-17/630011-630011.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-18/630108-630108.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-17/609755-609755.md"><b>රිය අනතුරු අවම කර ගැනීමේ අරමුණින් උත්සව සමය තුළ රථ වාහන වැරදි කරන රියැදුරන් අත්අඩංගුවට ගැනීමේ මෙහෙයුම් දැඩි කිරීමට පොලිසියෙන් පියවර.</b></a> <code>2026-12-17</code></li>
-    <li><a href="News/2026-12-17/629999-629999.md"><b>සති දෙකක් තුළ ප්‍රදේශ දෙකකින් වාර්තා වූ භූ කම්පන සම්බන්ධයෙන් විශේෂ විමර්ශනයක්</b></a> <code>2026-12-17</code></li>
-    <li><a href="News/2026-12-17/629993-629993.md"><b>කොළොන්නාව තෙල් ගබඩාවට නව තෙල් ටැකි දෙකක්.</b></a> <code>2026-12-17</code></li>
-    <li><a href="News/2026-12-17/597726-2027-500.md"><b>2027දී රුසියාවෙන් මෙරටට නව රැකියා අවස්ථා 500ක්...</b></a> <code>2026-12-17</code></li>
-    <li><a href="News/2026-12-17/630037-630037.md"><b>ජනපති සහ රජයේ විධායක නිලධාරීන්ගේ ඒකාබද්ධ කමිටුවේ නියෝජිතයින් අතර හමුවක්</b></a> <code>2026-12-17</code></li>
+    <li><a href="News/2026-12-18/630098-630098.md"><b>ශ්‍රී ලංකා නාවික හමුදාවේ සම්බන්ධීකරණයෙන් ජාත්‍යන්තර මුහුදේ ගින්නට හසුවූ විදේශීය නෞකාවක ආපදාවට ලක්වූ 23 දෙනෙකු බේරා ගැනෙයි.</b></a> <code>2026-12-18</code></li>
+    <li><a href="News/2026-12-18/630091-60-40.md"><b>වත්තේගම, යටවරකන්ද ප්‍රදේශයේදී ආරවුලක් දුරදිග යාමෙන් 60 හැවිරිදි පියා 40 හැවිරිදි සිය පුතුව තියුණු ආයුධවලින් පහරදී ඝාතනය කරයි</b></a> <code>2026-12-18</code></li>
+    <li><a href="News/2026-12-18/630079-630079.md"><b>මත්ද්‍රව්‍ය වැටලීමකට ගිය පොලිස් නිලධාරීයෙකුට දෙහිවල දුම්රියපොල ආසන්නයේදී පහරදී තුවාල සිදු කළ සැකකරුවන් දෙදෙනෙකු හා සැකකාරියක් අත්අඩංගුවට - පොලීසිය</b></a> <code>2026-12-18</code></li>
+    <li><a href="News/2026-12-18/630073-630073.md"><b>මෙරටට පැමිණි සංචාරකයින් සංඛ්‍යාව ලක්ෂ 22 ඉක්මවයි....</b></a> <code>2026-12-18</code></li>
+    <li><a href="News/2026-12-18/630085-630085.md"><b>හිටපු රාජ්‍ය අමාත්‍ය ඩයනා ගමගේට කොළඹ මහාධිකරණයෙන් බරපතල වැඩ සහිත වසරක සිර දඬුවම්.</b></a> <code>2026-12-18</code></li>
   </ul>
 </details>
 
