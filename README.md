@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-18/630108-630108.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (7)-630108_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-19/630138-630138.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/Traffice-Police-630138_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ලොව දක්ෂිණ‍ ධ්‍රැවයට ළඟා වූ පළමු ශ්‍රී ලාංකිකයා ලෙස ජොහාන් පීරිස් ඉතිහාසයට එක්වෙයි!</h2>
+<h2>උත්සව සමයේ රථවාහන තදබදය පාලනයට, පොලීසියෙන් උපදෙස් මාලාවක්.</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-18&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-19&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-18/630108-630108.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-19/630138-630138.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-18/630098-630098.md"><b>ශ්‍රී ලංකා නාවික හමුදාවේ සම්බන්ධීකරණයෙන් ජාත්‍යන්තර මුහුදේ ගින්නට හසුවූ විදේශීය නෞකාවක ආපදාවට ලක්වූ 23 දෙනෙකු බේරා ගැනෙයි.</b></a> <code>2026-12-18</code></li>
-    <li><a href="News/2026-12-18/630091-60-40.md"><b>වත්තේගම, යටවරකන්ද ප්‍රදේශයේදී ආරවුලක් දුරදිග යාමෙන් 60 හැවිරිදි පියා 40 හැවිරිදි සිය පුතුව තියුණු ආයුධවලින් පහරදී ඝාතනය කරයි</b></a> <code>2026-12-18</code></li>
-    <li><a href="News/2026-12-18/630085-630085.md"><b>හිටපු රාජ්‍ය අමාත්‍ය ඩයනා ගමගේට කොළඹ මහාධිකරණයෙන් බරපතල වැඩ සහිත වසරක සිර දඬුවම්.</b></a> <code>2026-12-18</code></li>
-    <li><a href="News/2026-12-18/630079-630079.md"><b>මත්ද්‍රව්‍ය වැටලීමකට ගිය පොලිස් නිලධාරීයෙකුට දෙහිවල දුම්රියපොල ආසන්නයේදී පහරදී තුවාල සිදු කළ සැකකරුවන් දෙදෙනෙකු හා සැකකාරියක් අත්අඩංගුවට - පොලීසිය</b></a> <code>2026-12-18</code></li>
     <li><a href="News/2026-12-18/630126-630126.md"><b>ජනපති සහ රජයේ වෛද්‍ය නිලධාරීන්ගේ සංගමය අතර සාකච්ඡාවක්...</b></a> <code>2026-12-18</code></li>
+    <li><a href="News/2026-12-18/630120-630120.md"><b>ඓතිහාසික දීඝවාපි මහා සෑයේ වත්මන් තත්ත්වය සහ එහි සංරක්ෂණ කටයුතු පිළිබඳ විශේෂ සාකච්ඡාවක් ජනපති ප්‍රධානත්වයෙන්</b></a> <code>2026-12-18</code></li>
+    <li><a href="News/2026-12-18/630114-630114.md"><b>ක්‍රිෂ් ගනුදෙනුවේ අල්ලස් සිද්ධියට නාමල් රාජපක්ෂ යළි රිමාන්ඩ්</b></a> <code>2026-12-18</code></li>
+    <li><a href="News/2026-12-18/630108-630108.md"><b>ලොව දක්ෂිණ‍ ධ්‍රැවයට ළඟා වූ පළමු ශ්‍රී ලාංකිකයා ලෙස ජොහාන් පීරිස් ඉතිහාසයට එක්වෙයි!</b></a> <code>2026-12-18</code></li>
+    <li><a href="News/2026-12-19/630150-CID-SF.md"><b>CIDය ඩුබායිහිදී අත්අඩංගුවට ගත් SF ජගත් නමැති සංවිධානාත්මක අපරාධකරු දිවයිනට රැගෙන එයි.</b></a> <code>2026-12-19</code></li>
   </ul>
 </details>
 
