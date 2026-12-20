@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-19/630168-630168.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (4)-630168_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-20/630198-232-PSL.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (7)-630198_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>දිට්වා ව්‍යසනයෙන් නිවාස අහිමි වූවන්ගේ නිවාස ගැටලුවට කඩිනම් විසඳුම් අවශ්‍යයි – ජනපති</h2>
+<h2>ට්‍රැවිස් හෙඩ්ට ඕස්ට්‍රේලියානු ඩොලර් මිලියන 23.2ක වාර්තාගත PSL කොන්ත්‍රාත්තුවක්!</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-19&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-20&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-19/630168-630168.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-20/630198-232-PSL.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-19/630162-101.md"><b>ශ්‍රී ලංකා යුද්ධ හමුදා විද්‍යාපීඨයේ 101 වන කෙඩෙට් නිලධාරී / නිලධාරිණි විසිරයාමේ පෙළපාලි උත්සවය</b></a> <code>2026-12-19</code></li>
-    <li><a href="News/2026-12-19/630144-630144.md"><b>මත්ද්‍රව්‍ය ප්‍රවාහනය කරමින් තිබූ ධීවර යාත්‍රාවක් සමග සැකකරුවන් හය දෙනෙකු දකුණු මුහුදේදී අත්අඩංගුවට.</b></a> <code>2026-12-19</code></li>
-    <li><a href="News/2026-12-19/630138-630138.md"><b>උත්සව සමයේ රථවාහන තදබදය පාලනයට, පොලීසියෙන් උපදෙස් මාලාවක්.</b></a> <code>2026-12-19</code></li>
-    <li><a href="News/2026-12-19/630132-630132.md"><b>අඩුපීඩන කලාපයේ බලපෑමෙන් ප්‍රදේශ රැසකට තද වැසි....</b></a> <code>2026-12-19</code></li>
     <li><a href="News/2026-12-19/630174-630174.md"><b>අඩු පීඩන කලාපය දිවයිනට තවත් ළං වෙයි</b></a> <code>2026-12-19</code></li>
+    <li><a href="News/2026-12-19/630168-630168.md"><b>දිට්වා ව්‍යසනයෙන් නිවාස අහිමි වූවන්ගේ නිවාස ගැටලුවට කඩිනම් විසඳුම් අවශ්‍යයි – ජනපති</b></a> <code>2026-12-19</code></li>
+    <li><a href="News/2026-12-19/630162-101.md"><b>ශ්‍රී ලංකා යුද්ධ හමුදා විද්‍යාපීඨයේ 101 වන කෙඩෙට් නිලධාරී / නිලධාරිණි විසිරයාමේ පෙළපාලි උත්සවය</b></a> <code>2026-12-19</code></li>
+    <li><a href="News/2026-12-19/630156-2026-19.md"><b>2026, 19න් පහළ ආසියානු රග්බි ශූරතාවය ශ්‍රී ලංකාවට</b></a> <code>2026-12-19</code></li>
+    <li><a href="News/2026-12-20/630192-630192.md"><b>උත්සව සමයේ විශේෂ බස් සේවා හෙට සිට</b></a> <code>2026-12-20</code></li>
   </ul>
 </details>
 
