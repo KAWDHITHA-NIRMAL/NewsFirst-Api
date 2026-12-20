@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-20/630198-232-PSL.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (7)-630198_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-20/630210-630210.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (3)-630210_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ට්‍රැවිස් හෙඩ්ට ඕස්ට්‍රේලියානු ඩොලර් මිලියන 23.2ක වාර්තාගත PSL කොන්ත්‍රාත්තුවක්!</h2>
+<h2>උඩවලවේදි ෆේස්බුක් සාදයක් වටලා,19ක් අත්අඩංගුවට.</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-20&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-20/630198-232-PSL.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-20/630210-630210.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,10 +42,10 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-20/630204-630204.md"><b>‍මොණරාගල ප්‍රදේශ කිහිපයකට තද සුළඟකින් හානි.</b></a> <code>2026-12-20</code></li>
+    <li><a href="News/2026-12-20/630198-232-PSL.md"><b>ට්‍රැවිස් හෙඩ්ට ඕස්ට්‍රේලියානු ඩොලර් මිලියන 23.2ක වාර්තාගත PSL කොන්ත්‍රාත්තුවක්!</b></a> <code>2026-12-20</code></li>
     <li><a href="News/2026-12-19/630174-630174.md"><b>අඩු පීඩන කලාපය දිවයිනට තවත් ළං වෙයි</b></a> <code>2026-12-19</code></li>
     <li><a href="News/2026-12-19/630168-630168.md"><b>දිට්වා ව්‍යසනයෙන් නිවාස අහිමි වූවන්ගේ නිවාස ගැටලුවට කඩිනම් විසඳුම් අවශ්‍යයි – ජනපති</b></a> <code>2026-12-19</code></li>
-    <li><a href="News/2026-12-19/630162-101.md"><b>ශ්‍රී ලංකා යුද්ධ හමුදා විද්‍යාපීඨයේ 101 වන කෙඩෙට් නිලධාරී / නිලධාරිණි විසිරයාමේ පෙළපාලි උත්සවය</b></a> <code>2026-12-19</code></li>
-    <li><a href="News/2026-12-19/630156-2026-19.md"><b>2026, 19න් පහළ ආසියානු රග්බි ශූරතාවය ශ්‍රී ලංකාවට</b></a> <code>2026-12-19</code></li>
     <li><a href="News/2026-12-20/630192-630192.md"><b>උත්සව සමයේ විශේෂ බස් සේවා හෙට සිට</b></a> <code>2026-12-20</code></li>
   </ul>
 </details>
