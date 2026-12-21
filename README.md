@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-20/630210-630210.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (3)-630210_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-21/630270-630270.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (1) (9)-630270_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>උඩවලවේදි ෆේස්බුක් සාදයක් වටලා,19ක් අත්අඩංගුවට.</h2>
+<h2>වසරක 8කට පසු සුපිරි සඳක් දැක ගැනීමට මෙරට ජනතාවට අවස්ථාව...</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-20&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-21&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-20/630210-630210.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-21/630270-630270.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-20/630204-630204.md"><b>‍මොණරාගල ප්‍රදේශ කිහිපයකට තද සුළඟකින් හානි.</b></a> <code>2026-12-20</code></li>
-    <li><a href="News/2026-12-20/630198-232-PSL.md"><b>ට්‍රැවිස් හෙඩ්ට ඕස්ට්‍රේලියානු ඩොලර් මිලියන 23.2ක වාර්තාගත PSL කොන්ත්‍රාත්තුවක්!</b></a> <code>2026-12-20</code></li>
-    <li><a href="News/2026-12-20/630186-630186.md"><b>ප්‍රදේශ රැසකට තවදුරටත් තද වැසි</b></a> <code>2026-12-20</code></li>
-    <li><a href="News/2026-12-20/630180-630180.md"><b>SF ජගත් රඳවාගෙන ප්‍රශ්න කිරීමට අවසර</b></a> <code>2026-12-20</code></li>
-    <li><a href="News/2026-12-21/630222-IPL-PSL.md"><b>IPL – PSL ගැටුම: ලෝක ක්‍රිකට් පිටියේ අලුත්ම මුදල් සටන! සුපිරි ක්‍රීඩකයන් වෙනුවෙන් ලීග් දෙකක් අතර බල අරගලයක්?</b></a> <code>2026-12-21</code></li>
+    <li><a href="News/2026-12-21/630264-630264.md"><b>කාලගුණයෙන් ජනතාවට දැනුම් දීමක්....</b></a> <code>2026-12-21</code></li>
+    <li><a href="News/2026-12-21/630252-630252.md"><b>අයහපත් කාලගුණික තත්ත්වය හේතුවෙන් වසා දැමුණු කුමන ජාතික උද්‍යානය අද සිට යළි විවෘත කෙරේ...</b></a> <code>2026-12-21</code></li>
+    <li><a href="News/2026-12-21/624989-624989.md"><b>උත්සව සමය වෙනුවෙන් අද සිට විශේෂ ප්‍රවාහන සේවා....</b></a> <code>2026-12-21</code></li>
+    <li><a href="News/2026-12-21/630240-3900.md"><b>මෙට්‍රික් ටොන් 3900ක් රැගත් ගෑස් නෞකාවක් දිවයිනට - ලිට්‍රෝ සමාගම</b></a> <code>2026-12-21</code></li>
+    <li><a href="News/2026-12-21/629412-629412.md"><b>සා/පෙළ විභාග ප්‍රශ්න පත්‍ර ඇගයීම් කටයුතු ලබන පළමු වැනිදා සිට</b></a> <code>2026-12-21</code></li>
   </ul>
 </details>
 
