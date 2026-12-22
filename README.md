@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-21/630295-630295.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/6cd693a6-rain--499296-630295_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-21/630301-630301.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (5)-630301_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>පළාත් හතරකට දැනට පවතින වැසි තත්ත්වය තවදුරටත්</h2>
+<h2>අග්නිදිග ආසියාවේ ක්‍රියාත්මක වූ පරිගණක අපරාධ කල්ලි ශ්‍රී ලංකාවට ඇතුළු වී ඇතැයි, අනතුරු ඇගවීමක්!</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-21&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-21/630295-630295.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-21/630301-630301.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-21/630295-630295.md"><b>පළාත් හතරකට දැනට පවතින වැසි තත්ත්වය තවදුරටත්</b></a> <code>2026-12-21</code></li>
     <li><a href="News/2026-12-21/629412-629412.md"><b>සා/පෙළ විභාග ප්‍රශ්න පත්‍ර ඇගයීම් කටයුතු ලබන පළමු වැනිදා සිට</b></a> <code>2026-12-21</code></li>
     <li><a href="News/2026-12-21/630276-630276.md"><b>ප්‍රදේශ කිහිපයක වායු ගුණාත්මකභාවය පහළට</b></a> <code>2026-12-21</code></li>
     <li><a href="News/2026-12-21/630270-630270.md"><b>වසරක 8කට පසු සුපිරි සඳක් දැක ගැනීමට මෙරට ජනතාවට අවස්ථාව...</b></a> <code>2026-12-21</code></li>
-    <li><a href="News/2026-12-21/630264-630264.md"><b>කාලගුණයෙන් ජනතාවට දැනුම් දීමක්....</b></a> <code>2026-12-21</code></li>
-    <li><a href="News/2026-12-21/630313-630313.md"><b>ජනපති පැල්මඩුල්ල “මිතුරු - මිතුරෝ ' පුනරුත්ථාපන මධ්‍යස්ථානයේ නිරීක්ෂණ චාරිකාවක</b></a> <code>2026-12-21</code></li>
+    <li><a href="News/2026-12-22/630319-184148.md"><b>නිකුත් වූ උසස් පෙළ ප්‍රතිඵල අනුව විශ්වවිද්‍යාල ප්‍රවේශය සදහා අයදුම් කිරීමට සුදුසුකම් ලැබූ සංඛ්‍යාව 184,148ක් - විභාග දෙපාර්තමේන්තුව</b></a> <code>2026-12-22</code></li>
   </ul>
 </details>
 
