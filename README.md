@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-23/630385-630385.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (3)-630385_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-23/630138-2027.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/Traffice-Police-630138_850x460-630405_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>යාපනය කෞතුකාගාර සොරකම සෙවීමට කමිටුවක්</h2>
+<h2>නත්තල් උත්සවය සහ 2027 නව වසර වෙනුවෙන් කොළඹ නගරයට විශේෂ රථ වාහන සැලැස්මක්....</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-23&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-23/630385-630385.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-23/630138-2027.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-23/630385-630385.md"><b>යාපනය කෞතුකාගාර සොරකම සෙවීමට කමිටුවක්</b></a> <code>2026-12-23</code></li>
+    <li><a href="News/2026-12-23/630373-SuperMoon.md"><b>'SuperMoon' දැක ගැනීමේ අවස්ථාව අද රාත්‍රියේ මෙරට ජනතාවට</b></a> <code>2026-12-23</code></li>
     <li><a href="News/2026-12-23/630367-630367.md"><b>උඳුවප් පොහොය අදයි...සිරිපා වන්දනා සමයත් ඇරඹේ....</b></a> <code>2026-12-23</code></li>
     <li><a href="News/2026-12-22/630361-630361.md"><b>කැබිතිගොල්ලෑවේ හේනකදී අත්අබෝම්බයක් පිපිරීමෙන් පුද්ගලයෙකු මරුට...</b></a> <code>2026-12-22</code></li>
-    <li><a href="News/2026-12-22/630355-630355.md"><b>එල්නිනෝ දේශගුණික බලපෑමට මුහුණදීම සඳහා පත්කළ විශේෂ අමාත්‍ය මණ්ඩල අනුකමිටුව සහ නිලධාරී කමිටුව රැස්වෙයි!</b></a> <code>2026-12-22</code></li>
-    <li><a href="News/2026-12-22/629455-22-12-2026.md"><b>22-12-2026 දිනට අදාළ කැබිනට් තීරණ</b></a> <code>2026-12-22</code></li>
-    <li><a href="News/2026-12-23/630391-421-105-51.md"><b>ව්‍යාජ රබර් මුද්‍රා 421ක් සහ ජාතික හැඳුනුම්පත් 105ක් සමග 51 හැවිරිදි ව්‍යාපාරිකයෙකු වන "බොනී" අත්අඩංගුවට</b></a> <code>2026-12-23</code></li>
+    <li><a href="News/2026-12-23/630397-15-6.md"><b>පාස්කු ප්‍රහාරයට සැකපිට අත්අඩංගුවට ගත් හමුදා නිලධාරියාගේ නිවසේ තිබී ජංගම දුරකථන 15ක් සහ සිම්පත් 6ක් සොයා ගනී.</b></a> <code>2026-12-23</code></li>
   </ul>
 </details>
 
