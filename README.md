@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-23/630138-2027.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/Traffice-Police-630138_850x460-630405_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-24/630437-630437.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (1) (3)-630437_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>නත්තල් උත්සවය සහ 2027 නව වසර වෙනුවෙන් කොළඹ නගරයට විශේෂ රථ වාහන සැලැස්මක්....</h2>
+<h2>තවත් ගෑස් නැවක් අද දිවයිනට, විශේෂ දිනයක් ලෙස සලකා අද ගෑස් බෙදා හරින බව ලිට්‍රෝ කියයි...</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-23&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-24&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-23/630138-2027.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-24/630437-630437.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,10 +42,10 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-23/630385-630385.md"><b>යාපනය කෞතුකාගාර සොරකම සෙවීමට කමිටුවක්</b></a> <code>2026-12-23</code></li>
-    <li><a href="News/2026-12-23/630379-630379.md"><b>උත්සව සමයේ ගම්බිම් බලා යන ජනතාවට අද සිට විශේෂ දුම්රිය සේවා.</b></a> <code>2026-12-23</code></li>
-    <li><a href="News/2026-12-23/630373-SuperMoon.md"><b>'SuperMoon' දැක ගැනීමේ අවස්ථාව අද රාත්‍රියේ මෙරට ජනතාවට</b></a> <code>2026-12-23</code></li>
-    <li><a href="News/2026-12-23/630367-630367.md"><b>උඳුවප් පොහොය අදයි...සිරිපා වන්දනා සමයත් ඇරඹේ....</b></a> <code>2026-12-23</code></li>
+    <li><a href="News/2026-12-24/630431-630431.md"><b>අසිරිමත් නත්තල අද මැදියම් රැයේ උදාවේ, මෙරට ප්‍රධාන දේව මෙහෙය මීගමුව ශාන්ත මරියා දේවස්ථානයේදී...</b></a> <code>2026-12-24</code></li>
+    <li><a href="News/2026-12-24/630425-T20.md"><b>ශ්‍රී ලංකා සහ ඉන්දීය කණ්ඩායම් අතර දෙවැනි T20 තරගය අද...</b></a> <code>2026-12-24</code></li>
+    <li><a href="News/2026-12-24/630419-630419.md"><b>කොහුවල වෙඩි තැබීමකින් පුද්ගලයෙකුට තුවාල...</b></a> <code>2026-12-24</code></li>
+    <li><a href="News/2026-12-23/630138-2027.md"><b>නත්තල් උත්සවය සහ 2027 නව වසර වෙනුවෙන් කොළඹ නගරයට විශේෂ රථ වාහන සැලැස්මක්....</b></a> <code>2026-12-23</code></li>
     <li><a href="News/2026-12-23/626083-30-8.md"><b>අද සිට ලබන 30 වැනිදා දක්වා ගෘහස්ථ ගෑස් සිලින්ඩර ලක්ෂ 8කට ආසන්න සංඛ්‍යාවක් වෙළෙඳපොලට නිකුත් කිරීමට සූදානම් - ලිට්‍රෝ සමාගම</b></a> <code>2026-12-23</code></li>
   </ul>
 </details>
