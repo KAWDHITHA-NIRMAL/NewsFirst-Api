@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-24/630455-T20.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (1) (6)-630455_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-25/630055-630055.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/6cd693a6-rain--499296-630055_850x460-630493_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ඉන්දු - ශ්‍රී ලංකා දෙවන T20 තරගයට පෙර, තරගය පැවැත්වෙන කටක්හි බරබාති ක්‍රීඩාංගණයේදී තණතීරුව අසළ සාම්ප්‍රදායික පූජාවක්. - ඉන්දීය මාධ්‍ය</h2>
+<h2>අද සිට වැසි වැඩි වෙයිද?</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-24&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-25&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-24/630455-T20.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-25/630055-630055.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-24/630449-450.md"><b>බඩෝවිට අසංකට අයත් රුපියල් ලක්ෂ 450ක වටිනා දේපළ පරිහරණය තාවකාලිකව අත්හිටුවයි</b></a> <code>2026-12-24</code></li>
-    <li><a href="News/2026-12-24/630443-630443.md"><b>නත්තල වෙනුවෙන් යුක්‍රේනය සහ රුසියාව අතර දෙදින සටන් විරාමය ඇරඹේ...</b></a> <code>2026-12-24</code></li>
-    <li><a href="News/2026-12-24/630437-630437.md"><b>තවත් ගෑස් නැවක් අද දිවයිනට, විශේෂ දිනයක් ලෙස සලකා අද ගෑස් බෙදා හරින බව ලිට්‍රෝ කියයි...</b></a> <code>2026-12-24</code></li>
-    <li><a href="News/2026-12-24/630431-630431.md"><b>අසිරිමත් නත්තල අද මැදියම් රැයේ උදාවේ, මෙරට ප්‍රධාන දේව මෙහෙය මීගමුව ශාන්ත මරියා දේවස්ථානයේදී...</b></a> <code>2026-12-24</code></li>
+    <li><a href="News/2026-12-25/630487-630487.md"><b>නත්තල වෙනුවෙන් කොළඹ නගරය ආශ්‍රිතව විශේෂ රථ වාහන සැලැස්මක්</b></a> <code>2026-12-25</code></li>
+    <li><a href="News/2026-12-25/630481-630481.md"><b>නත්තල වෙනුවෙන් රැඳවියන් 87 දෙනෙකුට නිදහස</b></a> <code>2026-12-25</code></li>
     <li><a href="News/2026-12-24/630461-630461.md"><b>ජනපතිට පාකිස්ථානයේ නිල සංචාරයකට ආරාධනා</b></a> <code>2026-12-24</code></li>
+    <li><a href="News/2026-12-24/630455-T20.md"><b>ඉන්දු - ශ්‍රී ලංකා දෙවන T20 තරගයට පෙර, තරගය පැවැත්වෙන කටක්හි බරබාති ක්‍රීඩාංගණයේදී තණතීරුව අසළ සාම්ප්‍රදායික පූජාවක්. - ඉන්දීය මාධ්‍ය</b></a> <code>2026-12-24</code></li>
+    <li><a href="News/2026-12-25/630500-630500.md"><b>අරිසිමලේ ආරණ්‍ය සේනාසනය සහ සුසාන භූමියක් වෙන්කර ඉදිකර තිබූ වැට අධිකරණ නියෝගයකින් ඉවත් කෙරේ...</b></a> <code>2026-12-25</code></li>
   </ul>
 </details>
 
