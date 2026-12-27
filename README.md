@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-26/630525-2026-23.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/d64b61df-tourists-497387-630525_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-27/630555-630555.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project-630555_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>2026 වසරේ මේ දක්වා ශ්‍රී ලංකාවට පැමිණි සංචාරකයින් සංඛ්‍යාව ලක්ෂ 23 ඉක්මවයි! - ශ්‍රී ලංකා සංචාරක සංවර්ධන අධිකාරිය</h2>
+<h2>බැටරි බලශක්ති ගබඩා පද්ධති ව්‍යාපෘතිය ඇරඹීමට සියලු කටයුතු සූදානම්</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-26&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-27&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-26/630525-2026-23.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-27/630555-630555.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-26/630519-630519.md"><b>ගොඩ ගැසී ඇති වාහන අංක තහඩු ජනවාරි 31 වැනිදාට පෙර රැගෙන නොගියහොත්, විනාශ කිරීමේ තීරණයක්...</b></a> <code>2026-12-26</code></li>
-    <li><a href="News/2026-12-25/630055-100.md"><b>ප්‍රදේශ රැසකට අද රාත්‍රියේ මිලිමීටර් 100ට වැඩි තද වැසි.</b></a> <code>2026-12-25</code></li>
-    <li><a href="News/2026-12-25/630500-630500.md"><b>අරිසිමලේ ආරණ්‍ය සේනාසනය සහ සුසාන භූමියක් වෙන්කර ඉදිකර තිබූ වැට අධිකරණ නියෝගයකින් ඉවත් කෙරේ...</b></a> <code>2026-12-25</code></li>
-    <li><a href="News/2026-12-25/630055-630055.md"><b>අද සිට වැසි වැඩි වෙයිද?</b></a> <code>2026-12-25</code></li>
+    <li><a href="News/2026-12-27/630543-630543.md"><b>පොලිස් නිලධාරීන්ට නව නිල ඇඳුම්, ලබන ජුනි මාසයේදී</b></a> <code>2026-12-27</code></li>
     <li><a href="News/2026-12-26/630537-630537.md"><b>මන්ත්‍රී කෞෂල්‍යා නරේන්ද්‍රන්ට පාර්ලිමේන්තු වරප්‍රසාද කමිටුවෙන් කැඳවීමක්</b></a> <code>2026-12-26</code></li>
+    <li><a href="News/2026-12-26/630531-2570.md"><b>සුනාමි කුළුණු ප්‍රතිසංස්කරණයට රුපියල් මිලියන 2570ක්</b></a> <code>2026-12-26</code></li>
+    <li><a href="News/2026-12-26/630525-2026-23.md"><b>2026 වසරේ මේ දක්වා ශ්‍රී ලංකාවට පැමිණි සංචාරකයින් සංඛ්‍යාව ලක්ෂ 23 ඉක්මවයි! - ශ්‍රී ලංකා සංචාරක සංවර්ධන අධිකාරිය</b></a> <code>2026-12-26</code></li>
+    <li><a href="News/2026-12-27/630567-630567.md"><b>කලවාන පොලීසියේ සැරයන්වරයෙකු කළ වෙඩි තැබීමකින්, කොස්තාපල්වරයෙකුට තුවාල</b></a> <code>2026-12-27</code></li>
   </ul>
 </details>
 
