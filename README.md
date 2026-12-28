@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-27/630592-630592.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (2)-630592_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-28/630637-630637.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (1) (5)-630637_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>වැල්ලවාය කිතුල්කොටේ ප්‍රදේශයේදී මෝටර් රථයක, වන අලියෙකු ගැටීමෙන් 8 හැවිරිදි දරුවෙකු සහ මවකට තුවාල...- පොලීසිය</h2>
+<h2>සංචාරක වීසා මත පැමිණ වීසා නීති උල්ලංඝනය කරමින් උණවටුනේ අවන්හලක සේවය කළ ඉන්දියානුවන් තිදෙනෙකු අත්අඩංගුවට....</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-27&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-28&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-27/630592-630592.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-28/630637-630637.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-27/630585-630585.md"><b>ප්‍රේක්ෂකයින් නිසා විරාට් කෝලි අපහසුතාවට පත්වෙයි!</b></a> <code>2026-12-27</code></li>
-    <li><a href="News/2026-12-27/630561-630561.md"><b>ප්‍රධාන මාර්ගයේ දුම්රිය ධාවනය යථා තත්ත්වයට</b></a> <code>2026-12-27</code></li>
-    <li><a href="News/2026-12-27/630555-630555.md"><b>බැටරි බලශක්ති ගබඩා පද්ධති ව්‍යාපෘතිය ඇරඹීමට සියලු කටයුතු සූදානම්</b></a> <code>2026-12-27</code></li>
-    <li><a href="News/2026-12-27/630549-630549.md"><b>දිවයිනේ ප්‍රදේශ රැසකට අද පස්වරුවේ වැසි</b></a> <code>2026-12-27</code></li>
-    <li><a href="News/2026-12-27/630598-630598.md"><b>දිස්ත්‍රික්ක 12කට ප්‍රබල අකුණු සහ ගිගුරුම් සහිත වැසි පිළිබඳව අවවාදාත්මක නිවේදනයක් .- කාලගුණ විද්‍යා දෙපාර්තමේන්තුව</b></a> <code>2026-12-27</code></li>
+    <li><a href="News/2026-12-28/630629-122831.md"><b>මේ වසරේ බීමත්ව රිය පැදවූ පුද්ගලයින් 122,831 කට නඩු!</b></a> <code>2026-12-28</code></li>
+    <li><a href="News/2026-12-28/629366-629366.md"><b>යළිත් රටපුරා ඩෙංගු රෝගීන් වාර්තාවීම ඉහළට....</b></a> <code>2026-12-28</code></li>
+    <li><a href="News/2026-12-28/630611-630611.md"><b>ශ්‍රී ලංකාවට එරෙහිව ඉන්දියාවට පූර්ණ තරගාවලි ජයක්...</b></a> <code>2026-12-28</code></li>
+    <li><a href="News/2026-12-28/630605-630605.md"><b>චීනයට එරෙහිව ඇමරිකානු කොංග්‍රසය සම්මත කරගත් පනතකට අත්සන් තැබීම, ට්‍රම්ප් ප්‍රතික්ෂේප කරයි...</b></a> <code>2026-12-28</code></li>
+    <li><a href="News/2026-12-28/630617-630617.md"><b>දෙහිවල වෙඩි තැබීමට හේතුව, මත්ද්‍රව්‍ය ආරවුලක්.... පොලීසිය කියයි...</b></a> <code>2026-12-28</code></li>
   </ul>
 </details>
 
