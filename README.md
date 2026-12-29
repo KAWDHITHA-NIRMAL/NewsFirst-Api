@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-28/630667-630667.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (12)-630667_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-29/630703-42-31.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (2)-630703_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ඇමරිකා හමුදාමය ක්‍රියාමාර්ග ගැන මෙරට දැඩි කණස්සල්ල</h2>
+<h2>මිලාන් ආසන දෙව්මැදුර අසල නවාතැන්පළකදී 42 හැවිරිදි ශ්‍රී ලාංකික කාන්තාවක් මරුට, 31 හැවිරිදි ශ්‍රී ලාංකිකයෙකු අත්අඩංගුවට. - ඉතාලි මාධ්‍ය</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-28&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-29&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-28/630667-630667.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-29/630703-42-31.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-28/630655-11-17.md"><b>මාස 11ක් තුළ මෙරට සමස්ත අපනයන ආදායම ඇමරිකා ඩොලර් බිලියන 17කට ආසන්න වෙයි.</b></a> <code>2026-12-28</code></li>
-    <li><a href="News/2026-12-28/630649-630649.md"><b>ගම්පහ ඔස්මන්ගෙන් කොළඹ ප්‍රධාන මහේස්ත්‍රාත්වරයා හමුවේ පැය දෙකහමාරක රහස් ප්‍රකාශයක්.</b></a> <code>2026-12-28</code></li>
-    <li><a href="News/2026-12-28/630643-630643.md"><b>ඇමරිකාවෙන් කියුබාවට ප්‍රහාරයක්....</b></a> <code>2026-12-28</code></li>
-    <li><a href="News/2026-12-28/630637-630637.md"><b>සංචාරක වීසා මත පැමිණ වීසා නීති උල්ලංඝනය කරමින් උණවටුනේ අවන්හලක සේවය කළ ඉන්දියානුවන් තිදෙනෙකු අත්අඩංගුවට....</b></a> <code>2026-12-28</code></li>
-    <li><a href="News/2026-12-28/630679-630679.md"><b>ඉතිහාසයේ වසරකදී වැඩිම සංචාරක පැමැණීම වාර්තාවෙයි</b></a> <code>2026-12-28</code></li>
+    <li><a href="News/2026-12-29/630697-630697.md"><b>ශ්‍රීලංකන් ගුවන් සේවක වැඩ වර්ජනය අවසන්...</b></a> <code>2026-12-29</code></li>
+    <li><a href="News/2026-12-29/630691-25000.md"><b>වැස්සෙන් වගාභුමි අක්කර 25,000කට හානි.</b></a> <code>2026-12-29</code></li>
+    <li><a href="News/2026-12-28/630667-630667.md"><b>ඇමරිකා හමුදාමය ක්‍රියාමාර්ග ගැන මෙරට දැඩි කණස්සල්ල</b></a> <code>2026-12-28</code></li>
+    <li><a href="News/2026-12-28/630661-630661.md"><b>ජනප්‍රිය ලේඛක, පුවත්පත් කලාවේදී එඩ්වඩ් මල්ලවආරච්චි අභාවප්‍රාප්ත වෙයි</b></a> <code>2026-12-28</code></li>
+    <li><a href="News/2026-12-29/630295-630295.md"><b>අද සිට වැඩිවන වැසි තත්ත්වය...</b></a> <code>2026-12-29</code></li>
   </ul>
 </details>
 
