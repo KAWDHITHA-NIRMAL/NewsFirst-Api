@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-30/630295-630295.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/6cd693a6-rain--499296-630295_850x460-630685_850x460-630733_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-30/630747-630747.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (1) (5)-630747_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>සබරගමුව ඇතුළු ප්‍රදේශ රැසකට අදත් ගිගුරුම් සහිත වැසි....</h2>
+<h2>රන්ජන් ජයලාල් කඩුවෙල නගරාධිපති ධුරයෙන් ඉල්ලා අස්වෙයි...</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-30&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-30/630295-630295.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-30/630747-630747.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,10 +42,10 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-30/630295-630295.md"><b>සබරගමුව ඇතුළු ප්‍රදේශ රැසකට අදත් ගිගුරුම් සහිත වැසි....</b></a> <code>2026-12-30</code></li>
     <li><a href="News/2026-12-30/630727-630727.md"><b>උසස් පෙළ සමතුන් විශ්වවිද්‍යාල සඳහා ලියාපදිංචිය ජනවාරි දෙවැනි සතියේ සිට....</b></a> <code>2026-12-30</code></li>
     <li><a href="News/2026-12-29/625729-625729.md"><b>පිරමිඩ් ජාවාරමේ සිටි තවත් පිරිසක් මහ බැංකුව හෙළිකරයි...</b></a> <code>2026-12-29</code></li>
     <li><a href="News/2026-12-29/630715-630715.md"><b>'වේ' ගඟේ ගිලිමෙන් තරුණයින් 03 දෙනෙකු මරුට...</b></a> <code>2026-12-29</code></li>
-    <li><a href="News/2026-12-29/630709-630709.md"><b>ක්‍රිෂ් අල්ලස් නඩුවට අදාළව නාමල් රාජපක්ෂ, ජානකී සිරිවර්ධන සහ නාලක ගොඩහේවා ලබන 05 දක්වා යළි රිමාන්ඩ්...</b></a> <code>2026-12-29</code></li>
     <li><a href="News/2026-12-30/630741-630741.md"><b>කියුබාවෙන් ඇමරිකාවට එල්ල විය හැකි ප්‍රහාරයක් ගැන, ට්‍රම්ප්ට අනතුරු ඇඟවීම් කළේ ඊශ්‍රායලය ද? - රොයිටර්ස් පුවත් සේවයෙන් අනාවරණයක්</b></a> <code>2026-12-30</code></li>
   </ul>
 </details>
