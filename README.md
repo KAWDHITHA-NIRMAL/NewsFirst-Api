@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-29/625729-625729.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/Central bank-570372-605129-625729_850x460-630579_850x460-630721_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-30/630295-630295.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/6cd693a6-rain--499296-630295_850x460-630685_850x460-630733_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>පිරමිඩ් ජාවාරමේ සිටි තවත් පිරිසක් මහ බැංකුව හෙළිකරයි...</h2>
+<h2>සබරගමුව ඇතුළු ප්‍රදේශ රැසකට අදත් ගිගුරුම් සහිත වැසි....</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-29&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-30&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-29/625729-625729.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-30/630295-630295.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-30/630727-630727.md"><b>උසස් පෙළ සමතුන් විශ්වවිද්‍යාල සඳහා ලියාපදිංචිය ජනවාරි දෙවැනි සතියේ සිට....</b></a> <code>2026-12-30</code></li>
+    <li><a href="News/2026-12-29/625729-625729.md"><b>පිරමිඩ් ජාවාරමේ සිටි තවත් පිරිසක් මහ බැංකුව හෙළිකරයි...</b></a> <code>2026-12-29</code></li>
     <li><a href="News/2026-12-29/630715-630715.md"><b>'වේ' ගඟේ ගිලිමෙන් තරුණයින් 03 දෙනෙකු මරුට...</b></a> <code>2026-12-29</code></li>
     <li><a href="News/2026-12-29/630709-630709.md"><b>ක්‍රිෂ් අල්ලස් නඩුවට අදාළව නාමල් රාජපක්ෂ, ජානකී සිරිවර්ධන සහ නාලක ගොඩහේවා ලබන 05 දක්වා යළි රිමාන්ඩ්...</b></a> <code>2026-12-29</code></li>
-    <li><a href="News/2026-12-29/630703-42-31.md"><b>මිලාන් ආසන දෙව්මැදුර අසල නවාතැන්පළකදී 42 හැවිරිදි ශ්‍රී ලාංකික කාන්තාවක් මරුට, 31 හැවිරිදි ශ්‍රී ලාංකිකයෙකු අත්අඩංගුවට. - ඉතාලි මාධ්‍ය</b></a> <code>2026-12-29</code></li>
-    <li><a href="News/2026-12-29/630697-630697.md"><b>ශ්‍රීලංකන් ගුවන් සේවක වැඩ වර්ජනය අවසන්...</b></a> <code>2026-12-29</code></li>
-    <li><a href="News/2026-12-29/630295-630295.md"><b>අද සිට වැඩිවන වැසි තත්ත්වය...</b></a> <code>2026-12-29</code></li>
+    <li><a href="News/2026-12-30/630741-630741.md"><b>කියුබාවෙන් ඇමරිකාවට එල්ල විය හැකි ප්‍රහාරයක් ගැන, ට්‍රම්ප්ට අනතුරු ඇඟවීම් කළේ ඊශ්‍රායලය ද? - රොයිටර්ස් පුවත් සේවයෙන් අනාවරණයක්</b></a> <code>2026-12-30</code></li>
   </ul>
 </details>
 
