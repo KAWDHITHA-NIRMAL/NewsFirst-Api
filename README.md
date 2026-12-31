@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-30/630747-630747.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (1) (5)-630747_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-31/630792-175-5.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (1) (2)-630792_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>රන්ජන් ජයලාල් කඩුවෙල නගරාධිපති ධුරයෙන් ඉල්ලා අස්වෙයි...</h2>
+<h2>ඉන්දියාවේ බැංකුවකට සයිබර් ප්‍රහාරයක්, ගනුදෙනු 175ක් හරහා ඉන්දීය රුපියල් කෝටි 5කට වැඩි මුදලක් සොරා ගැනේ...</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-30&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-31&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-30/630747-630747.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-31/630792-175-5.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-30/630741-630741.md"><b>කියුබාවෙන් ඇමරිකාවට එල්ල විය හැකි ප්‍රහාරයක් ගැන, ට්‍රම්ප්ට අනතුරු ඇඟවීම් කළේ ඊශ්‍රායලය ද? - රොයිටර්ස් පුවත් සේවයෙන් අනාවරණයක්</b></a> <code>2026-12-30</code></li>
-    <li><a href="News/2026-12-30/630295-630295.md"><b>සබරගමුව ඇතුළු ප්‍රදේශ රැසකට අදත් ගිගුරුම් සහිත වැසි....</b></a> <code>2026-12-30</code></li>
-    <li><a href="News/2026-12-30/630727-630727.md"><b>උසස් පෙළ සමතුන් විශ්වවිද්‍යාල සඳහා ලියාපදිංචිය ජනවාරි දෙවැනි සතියේ සිට....</b></a> <code>2026-12-30</code></li>
-    <li><a href="News/2026-12-29/625729-625729.md"><b>පිරමිඩ් ජාවාරමේ සිටි තවත් පිරිසක් මහ බැංකුව හෙළිකරයි...</b></a> <code>2026-12-29</code></li>
-    <li><a href="News/2026-12-30/630768-630768.md"><b>ගාල්ල, අම්බලංවත්ත ප්‍රදේශයේ වෙඩි තැබීමකින් කාන්තාවක් මරුට..</b></a> <code>2026-12-30</code></li>
+    <li><a href="News/2026-12-31/630786-630786.md"><b>කොළඹට අද විශේෂ ආරක්ෂක හා රථවාහන සැලැස්මක්... - පොලීසිය</b></a> <code>2026-12-31</code></li>
+    <li><a href="News/2026-12-31/630079-100.md"><b>අන්තර්ජාලය ඔස්සේ මූල්‍ය වංචා සිදුකළැයි සැකපිට චීන ජාතිකයින් 100කට අධික පිරිසක් අත්අඩංගුවට...</b></a> <code>2026-12-31</code></li>
+    <li><a href="News/2026-12-30/630753-630753.md"><b>ශ්‍රී ලංකා ගුවන් හමුදාවේ 21 වන ගුවන් හමුදාපතිවරයා ලෙස එයාර් මාර්ෂල් ලසිත සුමනවීර පත් කෙරේ!</b></a> <code>2026-12-30</code></li>
+    <li><a href="News/2026-12-30/630747-630747.md"><b>රන්ජන් ජයලාල් කඩුවෙල නගරාධිපති ධුරයෙන් ඉල්ලා අස්වෙයි...</b></a> <code>2026-12-30</code></li>
+    <li><a href="News/2026-12-31/630774-2027-6.md"><b>2027 වසරේ මුල් මාස 6 සඳහා ජල ගාස්තු වෙනස් නොකිරීමේ තීරණයක්....</b></a> <code>2026-12-31</code></li>
   </ul>
 </details>
 
