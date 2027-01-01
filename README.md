@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-31/630792-175-5.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2026/12/New Project (1) (2)-630792_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2027-01-01/630837-3000.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2027/01/portcity-630837_850x460.jpeg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ඉන්දියාවේ බැංකුවකට සයිබර් ප්‍රහාරයක්, ගනුදෙනු 175ක් හරහා ඉන්දීය රුපියල් කෝටි 5කට වැඩි මුදලක් සොරා ගැනේ...</h2>
+<h2>වරාය නගරයෙන් දිනකට වැලි කියුබ් 3,000ක් පිටතට? මහා පරිමාණ වැලි ජාවාරමක් ගැන විපක්ෂයෙන් අනාවරණයක්!</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-31&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2027-01-01&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-31/630792-175-5.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2027-01-01/630837-3000.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-31/630786-630786.md"><b>කොළඹට අද විශේෂ ආරක්ෂක හා රථවාහන සැලැස්මක්... - පොලීසිය</b></a> <code>2026-12-31</code></li>
-    <li><a href="News/2026-12-31/630079-100.md"><b>අන්තර්ජාලය ඔස්සේ මූල්‍ය වංචා සිදුකළැයි සැකපිට චීන ජාතිකයින් 100කට අධික පිරිසක් අත්අඩංගුවට...</b></a> <code>2026-12-31</code></li>
-    <li><a href="News/2026-12-31/630774-2027-6.md"><b>2027 වසරේ මුල් මාස 6 සඳහා ජල ගාස්තු වෙනස් නොකිරීමේ තීරණයක්....</b></a> <code>2026-12-31</code></li>
-    <li><a href="News/2026-12-30/630768-630768.md"><b>ගාල්ල, අම්බලංවත්ත ප්‍රදේශයේ වෙඩි තැබීමකින් කාන්තාවක් මරුට..</b></a> <code>2026-12-30</code></li>
-    <li><a href="News/2027-01-01/630811-2027.md"><b>නැවුම් බලාපෙරොත්තු රැසක් සමගින් 2027 නව වසර උදාවෙයි...</b></a> <code>2027-01-01</code></li>
+    <li><a href="News/2027-01-01/630829-630829.md"><b>පෝට් සිටියේ වැලි පිටතට විකුණනන ජාවාරමක්?</b></a> <code>2027-01-01</code></li>
+    <li><a href="News/2026-12-31/630805-214.md"><b>සයිබර් අපරාධ කළැයි සැක චීන ජාතිකයින් ඇතුළු 214ක් රිමාන්ඩ්</b></a> <code>2026-12-31</code></li>
+    <li><a href="News/2026-12-31/630799-630799.md"><b>වාහන ආනයන මත පනවා තිබූ 50% ක අධිභාරය අදින් අවසන්</b></a> <code>2026-12-31</code></li>
+    <li><a href="News/2026-12-31/630792-175-5.md"><b>ඉන්දියාවේ බැංකුවකට සයිබර් ප්‍රහාරයක්, ගනුදෙනු 175ක් හරහා ඉන්දීය රුපියල් කෝටි 5කට වැඩි මුදලක් සොරා ගැනේ...</b></a> <code>2026-12-31</code></li>
+    <li><a href="News/2027-01-01/627228-627228.md"><b>මැලේසියාවේ සාදයක් අතරතුර ලාංකිකයින් 93ක් අත්අඩංගුවට</b></a> <code>2027-01-01</code></li>
   </ul>
 </details>
 
