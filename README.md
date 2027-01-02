@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2027-01-01/630837-3000.md">
-  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2027/01/portcity-630837_850x460.jpeg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2027-01-02/630843-630843.md">
+  <img src="https://cdn.newsfirst.lk/sinhala-uploads/2027/01/Central bank-570372-605129-630843_850x460.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>වරාය නගරයෙන් දිනකට වැලි කියුබ් 3,000ක් පිටතට? මහා පරිමාණ වැලි ජාවාරමක් ගැන විපක්ෂයෙන් අනාවරණයක්!</h2>
+<h2>ශ්‍රී ලංකා මහ බැංකුව විශේෂ නිවේදනයක්</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2027-01-01&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2027-01-02&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=NewsFirst&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=NewsFirst&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2027-01-01/630837-3000.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2027-01-02/630843-630843.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2027-01-01/630837-3000.md"><b>වරාය නගරයෙන් දිනකට වැලි කියුබ් 3,000ක් පිටතට? මහා පරිමාණ වැලි ජාවාරමක් ගැන විපක්ෂයෙන් අනාවරණයක්!</b></a> <code>2027-01-01</code></li>
     <li><a href="News/2027-01-01/630829-630829.md"><b>පෝට් සිටියේ වැලි පිටතට විකුණනන ජාවාරමක්?</b></a> <code>2027-01-01</code></li>
+    <li><a href="News/2027-01-01/630811-2027.md"><b>නැවුම් බලාපෙරොත්තු රැසක් සමගින් 2027 නව වසර උදාවෙයි...</b></a> <code>2027-01-01</code></li>
     <li><a href="News/2026-12-31/630805-214.md"><b>සයිබර් අපරාධ කළැයි සැක චීන ජාතිකයින් ඇතුළු 214ක් රිමාන්ඩ්</b></a> <code>2026-12-31</code></li>
-    <li><a href="News/2026-12-31/630799-630799.md"><b>වාහන ආනයන මත පනවා තිබූ 50% ක අධිභාරය අදින් අවසන්</b></a> <code>2026-12-31</code></li>
-    <li><a href="News/2026-12-31/630792-175-5.md"><b>ඉන්දියාවේ බැංකුවකට සයිබර් ප්‍රහාරයක්, ගනුදෙනු 175ක් හරහා ඉන්දීය රුපියල් කෝටි 5කට වැඩි මුදලක් සොරා ගැනේ...</b></a> <code>2026-12-31</code></li>
-    <li><a href="News/2027-01-01/627228-627228.md"><b>මැලේසියාවේ සාදයක් අතරතුර ලාංකිකයින් 93ක් අත්අඩංගුවට</b></a> <code>2027-01-01</code></li>
+    <li><a href="News/2027-01-02/630849-630849.md"><b>මැදපෙරදිග යළිත් යුද ගිනි ඇවිළෙයි! ඇමරිකාව සහ ඊශ්‍රායලය ඉරානයට දැවැන්ත ප්‍රහාර මාලාවක් දියත් කරයි – ඉරානයෙන් ප්‍රතිප්‍රහාර!</b></a> <code>2027-01-02</code></li>
   </ul>
 </details>
 
